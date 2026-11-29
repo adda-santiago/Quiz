@@ -591,6 +591,7 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .mod-estado.mal{color:var(--error,#BA1A1A)}
 .mod-ayuda{text-align:left;font-size:.9rem;margin:0;display:flex;flex-direction:column;gap:8px;width:100%}
 .mod-ayuda[hidden]{display:none}
+.pe-tip{background:#FEF3C7;border-radius:12px;padding:8px 14px;margin:0;font-weight:600}.pe-tip[hidden]{display:none}
 .mod-alt{width:100%}.mod-alt summary{cursor:pointer;font-weight:600;color:var(--on-s-var);text-align:center;padding:6px 0}
 .diag summary{cursor:pointer;font-weight:600;color:var(--on-s-var)}
 .diag pre{white-space:pre-wrap;font-size:.72rem;line-height:1.35;background:var(--s-low);border-radius:8px;padding:8px;max-height:260px;overflow:auto;text-align:left;margin:6px 0}
@@ -614,7 +615,7 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .host.fs-limpio.en-diapo{background:#000}
 .host.fs-limpio.en-diapo .stage{padding:0;max-width:none;margin:0;width:100%;border-radius:0;background:none;box-shadow:none}
 .host.fs-limpio.en-diapo .stage .lienzo{width:min(100vw,calc(100dvh * 16 / 9));border-radius:0;box-shadow:none}
-.pedir-fs{position:fixed;left:50%;top:86px;transform:translateX(-50%);z-index:35;display:flex;align-items:center;gap:8px;background:#180157e6;color:#fff;padding:.7em 1.2em;border-radius:999px;font-weight:600;box-shadow:0 8px 24px #0005;cursor:pointer;animation:anFundido .3s}
+.pedir-fs{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:35;display:flex;align-items:center;gap:8px;background:#180157e6;color:#fff;padding:.7em 1.2em;border-radius:999px;font-weight:600;box-shadow:0 8px 24px #0005;cursor:pointer;animation:anFundido .3s}
 .r-estado{margin:0}
 .r-prev{width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#180157;box-shadow:var(--sombra);position:relative}
 .r-prev .lienzo{width:100%;height:100%;border-radius:0;box-shadow:none}
@@ -2005,7 +2006,7 @@ function vistaInicio() {
     guardar: descargarQuiz,
     nuevo: () => cambiarQuiz({ config: { titulo: 'Quiz nuevo' }, items: [nuevoItem('diapositiva')] }).then(vistaEditor),
     ejemplo: () => cambiarQuiz(ejemploQuiz()).then(vistaInicio),
-    usarPantalla: () => vistaPantalla(),
+    usarPantalla: () => { document.documentElement.requestFullscreen?.().catch(() => { }); vistaPantalla(); }, // este clic permite la pantalla completa
     exportarPdf: () => abrirExportarPdf(),
     abrirQ: el => IDB.get('q:' + el.dataset.id).then(v => { if (!v) return aviso('No se encontró ese quiz.'); return cambiarQuiz(JSON.parse(v)).then(vistaInicio); }),
     dupQ: el => IDB.get('q:' + el.dataset.id).then(v => { if (!v) return; const q = normalizarQuiz(JSON.parse(v)); q.id = nid() + nid(); q.config.titulo += ' (copia)'; return guardarEnIndice(q).then(vistaInicio); }),
@@ -3704,7 +3705,7 @@ function renderHost() {
   H.ultClave = clave;
   const fp = quiz.config.fondoPres, conFondo = fp && fp.tipo !== 'ninguno' && H.fase !== 'slide';
   const conVideo = H.fase === 'slide' && videosEn(it0);
-  const html = `<div class="host${conFondo ? ' con-fondo' : ''}${H.vista ? ' en-vista' : ''}${document.fullscreenElement && !H.vista ? ' fs-limpio' : ''}${H.fase === 'slide' ? ' en-diapo' : ''}" style="--c:${esc(quiz.config.color)};${conFondo ? esc(cssRelleno(fp)) : ''}">
+  const html = `<div class="host${conFondo ? ' con-fondo' : ''}${H.vista ? ' en-vista' : ''}${vistaLimpia() ? ' fs-limpio' : ''}${H.fase === 'slide' ? ' en-diapo' : ''}" style="--c:${esc(quiz.config.color)};${conFondo ? esc(cssRelleno(fp)) : ''}">
     <header class="top"><div class="top-in"><div class="marca"><div class="logo">${ic('church', 'fill')}</div><div><b>${esc(quiz.config.titulo)}</b><small>${sub}</small></div></div>
       <div class="pills"><span class="badge cyan"><span class="dot"></span>${tr('Sala {c}', { c: H.code })}</span>
         <span class="badge ind">${ic('group')}<span id="nResp">${textoContador()}</span></span>
@@ -3793,7 +3794,7 @@ function actualizarRemotos() {
   const it = quiz.items[H.idx];
   const st = { t: 'rstate', fase: H.fase, sub: H.rsub || '', btn: H.rbtn || tr('Siguiente'), titulo: it ? etiqueta(it) : quiz.config.titulo, pausa: !!H.pausa, atras: anteriorDiapo() >= 0,
     video: H.fase === 'slide' && videosEn(it), vidPlay: !!H.vidPlay, resp: Object.keys(H.resp).length, jug: conectados().length, codigo: H.code,
-    idx: H.idx, total: quiz.items.length, notas: H.fase === 'lobby' || H.fase === 'fin' ? '' : (it && it.notas) || '', silencio: !!SND.silencio, volumen: SND.volumen, qr: H.modal === 'qr', fs: !!document.fullscreenElement, pedirFs: !!H.pedirFs,
+    idx: H.idx, total: quiz.items.length, notas: H.fase === 'lobby' || H.fase === 'fin' ? '' : (it && it.notas) || '', silencio: !!SND.silencio, volumen: SND.volumen, qr: H.modal === 'qr', fs: !!document.fullscreenElement || !!H.limpio, pedirFs: !!H.pedirFs,
     num: it && esPregunta(it) ? numPregunta(H.idx) : 0, nPreg: quiz.items.filter(esPregunta).length,
     restante: H.fase === 'pregunta' ? Math.max(0, tiempoH() * 1000 - transcurrido()) : null, tiempo: H.fase === 'pregunta' ? tiempoH() : null, reloj: Date.now() - (H.inicio || Date.now()) };
   H.remotos.forEach(c => {
@@ -3828,12 +3829,17 @@ function porAprobar() { // nombres esperando aprobación (en el lobby y si algui
 }
 /* Pantalla completa: el navegador solo la permite tras un clic o una tecla en el computador. Si se pide desde el
    control remoto y no se puede, se espera el próximo clic/tecla (también sirve un presentador inalámbrico) y se avisa en pantalla. */
+const ventanaCompleta = () => !!document.fullscreenElement || matchMedia('(display-mode: fullscreen)').matches || (!navigator.webdriver && innerHeight >= screen.height - 2 && innerWidth >= screen.width - 2); // también F11
+const vistaLimpia = () => !!H && !H.vista && (ventanaCompleta() || !!H.limpio);
 function alternarPantallaCompleta() {
-  if (document.fullscreenElement) { H.pedirFs = false; document.exitFullscreen().catch(() => { }); return; }
+  if (document.fullscreenElement) { H.pedirFs = false; H.limpio = false; document.exitFullscreen().catch(() => { }); return; }
+  if (H.limpio) { H.limpio = false; H.pedirFs = false; renderHost(); return; } // vista limpia sin pantalla completa real: se apaga
   const pr = document.documentElement.requestFullscreen?.();
-  if (!pr) return;
-  pr.then(() => { H.pedirFs = false; renderHost(); }).catch(() => { H.pedirFs = true; renderHost(); });
+  const sinGesto = () => { H.limpio = true; H.pedirFs = true; renderHost(); }; // el navegador pide un clic en el computador: mientras, vista limpia
+  if (!pr) return sinGesto();
+  pr.then(() => { H.pedirFs = false; renderHost(); }).catch(sinGesto);
 }
+let tResize; addEventListener('resize', () => { clearTimeout(tResize); tResize = setTimeout(() => { if (H && !H.vista) renderHost(); }, 250); });
 ['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, e => {
   if (!(H && H.pedirFs && !document.fullscreenElement)) return;
   document.documentElement.requestFullscreen?.().then(() => { if (H) { H.pedirFs = false; renderHost(); } }).catch(() => { });
@@ -3845,7 +3851,7 @@ document.addEventListener('mousemove', e => {
   h.classList.add('ver-ctl'); clearTimeout(h._t);
   if (!e.target.closest('.top,.ctl')) h._t = setTimeout(() => h.classList.remove('ver-ctl'), 2500);
 });
-document.addEventListener('fullscreenchange', () => { if (H && !H.vista) { if (document.fullscreenElement) H.pedirFs = false; renderHost(); } });
+document.addEventListener('fullscreenchange', () => { if (H && !H.vista) { if (document.fullscreenElement) H.pedirFs = false; else if (H.limpio && !H.pedirFs) H.limpio = false; renderHost(); } });
 function modalQR() { // para los que llegan tarde
   let qr = '';
   try { const q = qrcode(0, 'M'); q.addData(urlUnirse()); q.make(); qr = q.createSvgTag(8, 2); } catch (e) { qr = `<p>${tr('(QR no disponible)')}</p>`; }
@@ -4289,6 +4295,7 @@ function vistaPantalla() {
         <div class="mod-fila"><input id="pCod" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri big" data-a="pConectar">Conectar</button></div></details>
       <p class="mod-estado" id="pEstado">⏳ Preparando…</p>
       <div class="mod-ayuda" id="pAyuda" hidden><p class="aviso">${TXT_RED}</p>${detallesDiag()}</div>
+      <p class="pe-tip" id="pFsTip">👆 Haz clic en cualquier parte de esta pantalla para verla completa antes de conectar.</p>
       <div class="botones"><button data-a="pFs">${ic('fullscreen')} Pantalla completa</button><button data-a="pVolver">Volver al inicio</button></div></div></div>`;
   const est = (t, error) => { const e = $('#pEstado'); if (e) { e.textContent = t; e.classList.toggle('mal', !!error); } const a = $('#pAyuda'); if (a) a.hidden = !error; };
   ACC = {
@@ -4304,6 +4311,10 @@ function vistaPantalla() {
     },
   };
   $('#pCod').onkeydown = e => { if (e.key === 'Enter') ACC.pConectar(); };
+  const alGesto = () => { if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => { }); };
+  ['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, function f() { if (S.ocupado || !document.querySelector('.pantalla-esp')) return document.removeEventListener(ev, f, true); alGesto(); }, true));
+  const pista = () => { const e = $('#pFsTip'); if (e) e.hidden = ventanaCompleta(); };
+  document.addEventListener('fullscreenchange', pista); setTimeout(pista, 300);
   function conectarPant(v, intento) { // la pantalla llama al moderador (con reintentos)
     est(intento > 1 ? `⏳ Reintentando (${intento} de 3)…` : '⏳ Conectando con el profesor…');
     diag(`pantalla ${S.peer.id} → conectar con moderador ${v} (intento ${intento})`);
@@ -4344,7 +4355,7 @@ function vistaPantalla() {
     if (typeof d.vol === 'number') SND.fijarVolumen(d.vol);
     vistaPresentar();
     if (!H) return;
-    if (!document.fullscreenElement && quiz.config.pantallaCompleta !== false) H.pedirFs = true;
+    if (!document.fullscreenElement && quiz.config.pantallaCompleta !== false) { H.pedirFs = true; H.limpio = true; }
     const dev = String(d.dev || '').slice(0, 40); H.remOk.add(dev); recordarRemoto(dev);
     let k = 0; const esperar = setInterval(() => { // esperar a que la sala esté abierta para dar el enlace
       if (!H) return clearInterval(esperar);
