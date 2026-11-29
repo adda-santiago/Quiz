@@ -327,6 +327,8 @@ A big bright rainbow arching across the sky over green hills after the rain, Noa
 
 ## 5. La torre de Babel (Génesis 11:1-9) · `babel`
 
+✅ **Hecha**: las 8 láminas están en la galería (`babel-01.jpg` … `babel-08.jpg`). La noe-12 se reemplazó por la versión sin niños.
+
 **Personajes y lugar**
 - Dios: solo luz dorada radiante.
 - La gente: familias y obreros del mundo antiguo con túnicas sencillas de colores; un líder orgulloso con túnica morada (la Biblia no da su nombre).
@@ -371,4 +373,72 @@ a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with
 **babel-08 · Se dispersan por toda la tierra (Génesis 11:8-9)**
 ```
 Small groups of families with donkeys and camels walking away from the unfinished a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with ramps and stairs winding around it in many different directions, toward mountains, toward the sea, toward forests and deserts far away, seen from high above like a map of the world being filled, hopeful new journeys, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 6. Abraham y la promesa (Génesis 12–22) · `abraham`
+
+**Personajes**
+- Dios: solo luz dorada radiante. Los tres visitantes: viajeros de túnica blanca con un brillo suave.
+- Abraham (Abram): hombre mayor, piel morena, barba y cabello grises, túnica larga a rayas café y crema, turbante claro.
+- Sara (Sarai): mujer mayor, piel morena, cabello largo con canas y pañuelo rosado.
+- Lot: sobrino, joven de barba negra corta y túnica verde.
+- Isaac: niño de unos doce años, cabello oscuro rizado y túnica celeste.
+- Pedagogía: en el monte Moriah no se muestra cuchillo ni a Isaac atado; el foco es la confianza y que Dios provee.
+
+**abraham-01 · Dios llama a Abram: «Sal de tu tierra» (Génesis 12:1-3)**
+```
+Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, standing on the flat roof of his house in an ancient city at dusk, looking up with wonder at a radiant warm golden light in the sky as God calls him, the city of mud brick houses around him, a sense of a big decision and trust, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-02 · Abram, Sarai y Lot parten hacia Canaán (Génesis 12:4-5)**
+```
+A long caravan leaving the city on a desert road, Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, walking in front with a wooden staff, Sarah, an older woman with brown skin and long grey-streaked hair under a rose-colored headscarf, riding a camel, Lot, a younger man with brown skin and a short black beard, wearing a green robe, leading sheep and goats, servants with donkeys loaded with tents and bundles, the sun rising ahead, a journey of faith into the unknown, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-03 · Abram construye un altar en Canaán (Génesis 12:7-8)**
+```
+Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, kneeling beside a simple stone altar he has built on a green hill in the land of Canaan, with tents and grazing flocks behind him, Sarah, an older woman with brown skin and long grey-streaked hair under a rose-colored headscarf, watching nearby, warm golden light shining down from the sky, worship and gratitude, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-04 · Abram y Lot se separan (Génesis 13:8-11)**
+```
+Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, and Lot, a younger man with brown skin and a short black beard, wearing a green robe, standing together on a high hill looking down at the land, Lot pointing toward a green and well-watered river valley with cities far away, while Abraham calmly lets him choose first, their flocks and tents spread around them, peaceful and generous mood, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-05 · «Mira las estrellas»: la promesa de Dios (Génesis 15:5)**
+```
+Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, standing outside his tent at night in the desert, looking up at an immense sky full of countless bright stars and the Milky Way, one hand raised toward them, a soft golden glow around him as God speaks, awe and hope, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-06 · Los tres visitantes (Génesis 18:1-8)**
+```
+Near great oak trees beside a large tent in the heat of the day, Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, bowing warmly to welcome three mysterious travelers in white robes with a soft heavenly glow, bread, a bowl of milk and food set on a mat for them, Sarah, an older woman with brown skin and long grey-streaked hair under a rose-colored headscarf, peeking from the tent door, kind hospitality, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-07 · Sara se ríe dentro de la tienda (Génesis 18:9-15)**
+```
+Inside the doorway of a large woven tent, Sarah, an older woman with brown skin and long grey-streaked hair under a rose-colored headscarf, covering her mouth and laughing in surprise as she hears the promise of a son, while outside under the oak trees Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, sits with the three glowing visitors, gentle and funny moment, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-08 · Nace Isaac: la promesa cumplida (Génesis 21:1-7)**
+```
+Sarah, an older woman with brown skin and long grey-streaked hair under a rose-colored headscarf, holding a newborn baby wrapped in a soft blanket and smiling with joy, Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, beside her laughing with happiness, inside a warm tent lit by oil lamps, friends and servants celebrating at the entrance, the joy of a promise fulfilled, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-09 · Abraham e Isaac suben al monte (Génesis 22:3-8)**
+```
+Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, and Isaac, a boy of about twelve with brown skin and curly dark hair, wearing a light blue tunic, walking up a rocky mountain path together at dawn, Isaac carrying a small bundle of firewood on his back and Abraham carrying a clay fire pot, the boy looking up at his father with trust, quiet, serious and full of faith, not violent, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-10 · Dios provee un carnero (Génesis 22:11-14)**
+```
+On top of the mountain beside a simple stone altar, Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, hugging Isaac, a boy of about twelve with brown skin and curly dark hair, wearing a light blue tunic, with relief and joy, both safe and smiling, a ram caught by its horns in a nearby thicket, bright golden light from heaven shining on them, an angelic glow, thankful and joyful, no knife and no violence, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**abraham-11 · Descendencia como las estrellas y la arena (Génesis 22:17-18)**
+```
+Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth,, now very old, sitting with Sarah, an older woman with brown skin and long grey-streaked hair under a rose-colored headscarf, on a hill by the seashore at twilight, the endless sand of the beach below them and countless stars appearing in the sky above, many tents and campfires of a large family spreading across the land, the promise of a great people, peaceful and hopeful, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```
