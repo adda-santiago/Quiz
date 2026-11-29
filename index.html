@@ -571,6 +571,28 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .r-timer.poco{background:#BA1A1A}
 .r-timer[hidden]{display:none}
 .r-aviso{margin:0;display:flex;gap:8px;align-items:flex-start}
+.r-vol{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap}
+.r-vol span{display:flex;align-items:center;gap:4px;color:var(--on-s-var)}
+.r-vol button{width:48px;height:44px;padding:0;justify-content:center;font-size:1.4rem;font-weight:700}
+.r-vol b{min-width:64px;text-align:center;font-family:var(--mono)}
+.usar-pantalla{display:flex;align-items:center;gap:12px;text-align:left;justify-content:flex-start;background:transparent;border:1px dashed var(--outline-var);margin-top:6px;padding:.8em 1em}
+.usar-pantalla .ms{font-size:1.8rem;color:var(--c);max-width:none}
+.usar-pantalla span{display:flex;flex-direction:column}.usar-pantalla small{font-weight:400;color:var(--on-s-var)}
+.moderador .top{justify-content:space-between}
+.mod-grid{display:grid;gap:16px;width:100%;max-width:1100px;margin:0 auto;padding:16px;box-sizing:border-box}
+@media (min-width:860px){.mod-grid{grid-template-columns:1fr 1fr;align-items:start;padding:24px}}
+.mod-paso{padding:20px;display:flex;flex-direction:column;gap:10px}
+.mod-paso h2{display:flex;align-items:center;gap:10px;margin:0 0 4px;font-size:1.5rem}
+.mod-paso .num{width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-size:1rem;flex:none}
+.mod-cod{font-family:var(--mono);font-weight:700;font-size:clamp(2.4rem,9vw,3.6rem);letter-spacing:.15em;color:var(--c);text-align:center}
+.mod-o{text-align:center;margin:0}
+.mod-fila{display:flex;gap:8px;width:100%}.mod-fila input{flex:1;font-family:var(--mono);font-size:1.4rem;letter-spacing:.2em;text-align:center;min-width:0}
+.mod-estado{font-weight:600;text-align:center;margin:4px 0 0}
+.url{color:var(--secondary,#006780);overflow-wrap:anywhere}
+.pantalla-esp{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:linear-gradient(135deg,#180157,#2D1E6B 55%,#A21CAF)}
+.pe-card{max-width:620px;width:100%;padding:36px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;--c:#180157}
+.pe-card .logo .ms{font-size:2.4rem}.pe-card h1{margin:0;font-size:2.6rem}.pe-card .mod-fila{max-width:420px}
+
 .r-pin{display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px;max-width:360px;width:100%;text-align:center}
 .r-pin>.ms{font-size:2.6rem;color:var(--c);max-width:none}.r-pin h2{margin:0;font-size:1.5rem}
 .r-pin input{font-family:var(--mono);font-size:2rem;text-align:center;letter-spacing:.3em;max-width:240px}
@@ -1055,6 +1077,7 @@ const I18N = { en: {}, me: {} };
   ['Letra más pequeña', 'Smaller text', 'Manja slova'], ['Letra más grande', 'Larger text', 'Veća slova'],
   ['Salir de pantalla completa', 'Exit full screen', 'Izađi iz cijelog ekrana'],
   ['El tiempo está en pausa', 'The timer is paused', 'Vrijeme je pauzirano'],
+  ['Volumen', 'Volume', 'Jačina zvuka'], ['Bajar volumen', 'Volume down', 'Smanji zvuk'], ['Subir volumen', 'Volume up', 'Pojačaj zvuk'], ['Moderador', 'Moderator', 'Moderator'],
   ['Dispositivo', 'Device', 'Uređaj'], ['Teléfono Android', 'Android phone', 'Android telefon'], ['Tablet Android', 'Android tablet', 'Android tablet'], ['Computador', 'Computer', 'Računar'],
   ['«{n}» quiere usar el control remoto', '“{n}” wants to use the remote control', '„{n}“ želi da koristi daljinski upravljač'], ['Permitir', 'Allow', 'Dozvoli'], ['Desconectar', 'Disconnect', 'Prekini vezu'],
   ['Este QR solo empareja mientras está abierto y se cierra solo al conectarse tu dispositivo. Otros dispositivos necesitarán tu permiso en esta pantalla.', 'This QR code only pairs while it is open and closes by itself when your device connects. Other devices will need your permission on this screen.', 'Ovaj QR kod uparuje samo dok je otvoren i zatvara se sam kad se tvoj uređaj poveže. Drugim uređajima će trebati tvoja dozvola na ovom ekranu.'],
@@ -1078,7 +1101,7 @@ function configDefecto() {
     bonusVelocidad: true, rankingCada: 1, mostrarCorrectaTelefono: true, permitirTarde: true,
     modoEquipos: false, nombresEquipos: 'Leones, Águilas, Corderos, Palomas', asignarEquipos: 'elegir',
     filtroActivo: true, palabrasBloqueadas: '', aprobarNombres: false, turnUrl: '', turnUsuario: '', turnClave: '',
-    sonidos: true, musica: true, transicion: 'fundido', idioma: 'es', pantallaCompleta: true, pausarConQR: true,
+    sonidos: true, musica: true, transicion: 'fundido', idioma: 'es', pantallaCompleta: true, pausarConQR: true, modoPresentar: 'preguntar',
     fondoPres: { tipo: 'ninguno', color: '#180157', colores: ['#180157', '#A21CAF'], angulo: 135, radial: false, imagen: '', oscurecer: 0.1 } };
 }
 function nuevoItem(tipo) {
@@ -1561,8 +1584,11 @@ function cambiarQuiz(q) { // abrir otro quiz como actual (el anterior ya quedó 
   return guardarAhora();
 }
 let tGuardar = null, errorGuardadoAvisado = false;
-function guardarLocal() { estadoGuardado('guardando'); clearTimeout(tGuardar); tGuardar = setTimeout(guardarAhora, 400); }
+let SOLO_PANTALLA = false; // este equipo solo muestra el quiz de otro (modo pantalla): no se guarda nada aquí
+function guardarLocal() {
+  if (SOLO_PANTALLA) return; estadoGuardado('guardando'); clearTimeout(tGuardar); tGuardar = setTimeout(guardarAhora, 400); }
 function guardarAhora() {
+  if (SOLO_PANTALLA) return Promise.resolve();
   clearTimeout(tGuardar); tGuardar = null;
   const s = JSON.stringify(quiz);
   registrarHistorial(s);
@@ -1604,12 +1630,19 @@ const midi = n => 440 * Math.pow(2, (n - 69) / 12);
 const SND = {
   ctx: null, master: null, musica: null,
   silencio: (() => { try { return localStorage.getItem('quiziglesia.silencio') === '1'; } catch (_) { return false; } })(),
+  volumen: (() => { try { const v = parseFloat(localStorage.getItem('quiziglesia.volumen')); return isNaN(v) ? 0.7 : Math.max(0, Math.min(1, v)); } catch (_) { return 0.7; } })(),
+  fijarVolumen(v) { // 0 a 1: música, efectos, audio de las preguntas y videos de YouTube
+    this.volumen = Math.max(0, Math.min(1, Math.round(v * 20) / 20)); try { localStorage.setItem('quiziglesia.volumen', this.volumen); } catch (_) { }
+    if (this.master && !this.silencio) this.master.gain.value = this.volumen;
+    if (typeof H !== 'undefined' && H && H.audio) H.audio.volume = this.volumen;
+    document.querySelectorAll('iframe.yt').forEach(f => { try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'setVolume', args: [Math.round(this.volumen * 100)] }), '*'); } catch (_) { } });
+  },
   init() {
-    if (!this.ctx) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return null; this.ctx = new C(); this.master = this.ctx.createGain(); this.master.gain.value = this.silencio ? 0 : 0.7; this.master.connect(this.ctx.destination); }
+    if (!this.ctx) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return null; this.ctx = new C(); this.master = this.ctx.createGain(); this.master.gain.value = this.silencio ? 0 : this.volumen; this.master.connect(this.ctx.destination); }
     if (this.ctx.state === 'suspended') this.ctx.resume();
     return this.ctx;
   },
-  alternar() { this.silencio = !this.silencio; try { localStorage.setItem('quiziglesia.silencio', this.silencio ? '1' : '0'); } catch (_) { } if (this.master) this.master.gain.value = this.silencio ? 0 : 0.7; },
+  alternar() { this.silencio = !this.silencio; try { localStorage.setItem('quiziglesia.silencio', this.silencio ? '1' : '0'); } catch (_) { } if (this.master) this.master.gain.value = this.silencio ? 0 : this.volumen; },
   nota(f, t, d, o = {}) {
     const c = this.ctx, osc = c.createOscillator(), g = c.createGain();
     osc.type = o.tipo || 'triangle'; osc.frequency.setValueAtTime(f, t);
@@ -1909,6 +1942,7 @@ function iniciar() {
   if (code) return vistaJugador(code.trim());
   if (qs.get('remoto')) return vistaRemoto(qs.get('remoto').trim(), qs.get('k') || '');
   if (qs.get('vista')) return vistaPrevia(qs.get('vista'));
+  if (qs.has('pantalla')) return vistaPantalla();
   IDB.get('indice').then(l => { INDICE = Array.isArray(l) ? l : []; return IDB.get('actual'); }).then(v => {
     if (v) { const q = JSON.parse(v); if (q && q.items) quiz = normalizarQuiz(q); }
     return guardarAhora(); // primera vez: pasar a IndexedDB lo que había en localStorage; además deja el quiz en "Mis quizzes"
@@ -1917,6 +1951,7 @@ function iniciar() {
 
 /* =================== INICIO =================== */
 function vistaInicio() {
+  if (SOLO_PANTALLA) { location.href = location.pathname; return; }
   detenerHost(); ponerIdioma('es');
   document.onkeydown = null;
   const nP = quiz.items.filter(esPregunta).length;
@@ -1947,6 +1982,7 @@ function vistaInicio() {
           <div class="campo-cod">${ic('pin')}<input id="jcode" inputmode="numeric" maxlength="5" placeholder="Ej. 48291" autocomplete="off"></div>
           <button class="sec big" data-a="unirme">Entrar ${ic('arrow_forward')}</button>
           <div class="nota">${ic('bolt', 'fill')}<span>Sin descargas ni registros: responde directo desde el navegador.</span></div>
+          <button class="usar-pantalla" data-a="usarPantalla">${ic('cast')} <span><b>¿Este equipo es la pantalla?</b><small>Úsalo como pantalla y maneja el quiz desde el teléfono o tablet del profesor.</small></span></button>
         </section>
       </div>
       ${listaMisQuizzes()}
@@ -1955,13 +1991,14 @@ function vistaInicio() {
   </div>`;
   $('#jcode').onkeydown = e => { if (e.key === 'Enter') ACC.unirme(); };
   ACC = {
-    presentar: () => vistaPresentar(),
+    presentar: () => iniciarPresentacion(),
     editar: () => vistaEditor(),
     abrir: () => abrirArchivo(vistaInicio),
 
     guardar: descargarQuiz,
     nuevo: () => cambiarQuiz({ config: { titulo: 'Quiz nuevo' }, items: [nuevoItem('diapositiva')] }).then(vistaEditor),
     ejemplo: () => cambiarQuiz(ejemploQuiz()).then(vistaInicio),
+    usarPantalla: () => vistaPantalla(),
     exportarPdf: () => abrirExportarPdf(),
     abrirQ: el => IDB.get('q:' + el.dataset.id).then(v => { if (!v) return aviso('No se encontró ese quiz.'); return cambiarQuiz(JSON.parse(v)).then(vistaInicio); }),
     dupQ: el => IDB.get('q:' + el.dataset.id).then(v => { if (!v) return; const q = normalizarQuiz(JSON.parse(v)); q.id = nid() + nid(); q.config.titulo += ' (copia)'; return guardarEnIndice(q).then(vistaInicio); }),
@@ -2052,7 +2089,7 @@ function vistaEditor() {
   };
   form.onchange = e => { if (e.target.dataset.f === 'imagen') renderForm(); };
   ACC = {
-    home: vistaInicio, guardar: descargarQuiz, presentar: () => vistaPresentar(),
+    home: vistaInicio, guardar: descargarQuiz, presentar: () => iniciarPresentacion(),
     abrir: () => abrirArchivo(() => { edSel = 0; vistaEditor(); }),
     sel: el => { edSel = +el.dataset.i; renderLista(); renderForm(); verVista('form'); },
     nFmt: el => { const ed = $('#notasEd'); if (!ed) return; if (document.activeElement !== ed) ed.focus();
@@ -2286,6 +2323,7 @@ function renderFormCampos() {
       ${fChk('Efectos de sonido (cuenta regresiva, revelar, podio…)', 'sonidos', c.sonidos)}
       ${fChk('Música de fondo en la sala de espera y en las preguntas', 'musica', c.musica)}
       ${fChk('Abrir la presentación en pantalla completa', 'pantallaCompleta', c.pantallaCompleta)}
+      <label class="fld sm ancho"><span>Al presentar</span><select data-f="modoPresentar">${[['preguntar', 'Preguntar cada vez'], ['pantalla', 'Este equipo es la pantalla'], ['moderador', 'Moderar desde mi teléfono o tablet (otro equipo hace de pantalla)']].map(([v, n]) => `<option value="${v}" ${(c.modoPresentar || 'preguntar') === v ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
       <label class="fld sm ancho"><span>Transición entre pantallas</span><select data-f="transicion">${TRANSICIONES.map(([v, n]) => `<option value="${v}" ${c.transicion === v ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
       <p class="hint">En la presentación: <b>P</b> pausa, <b>+</b> agrega 10 segundos, <b>M</b> silencia, <b>←</b> vuelve a la diapositiva anterior. Cada diapositiva puede tener su propia transición y animaciones de entrada.</p>
       ${fChk('Jugar por equipos (el puntaje se suma por equipo)', 'modoEquipos', c.modoEquipos)}
@@ -3690,7 +3728,7 @@ function comandoVideo(func) { // API de YouTube por postMessage (enablejsapi=1)
   document.querySelectorAll('.stage iframe.yt').forEach(f => { try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func, args: [] }), '*'); } catch (_) { } });
   if (H) { H.vidPlay = func === 'playVideo'; renderHost(); }
 }
-function urlRemoto() { return location.origin + location.pathname + '?remoto=' + H.code + '&k=' + H.token + (IDIOMA !== 'es' ? '&l=' + IDIOMA : ''); }
+function urlRemoto() { return location.origin + location.pathname + '?remoto=' + H.code + '&k=' + H.token; } // el control remoto usa el idioma del dispositivo del profesor
 /* ----- Seguridad del control remoto ----- *
    1) enlace con token secreto (cambia con «Nuevo enlace»); 2) PIN opcional (config.pinRemoto, máx. 5 intentos por conexión);
    3) un dispositivo nuevo queda esperando hasta que el profesor lo aprueba en el computador, salvo mientras el QR del control
@@ -3748,7 +3786,8 @@ function actualizarRemotos() {
   const it = quiz.items[H.idx];
   const st = { t: 'rstate', fase: H.fase, sub: H.rsub || '', btn: H.rbtn || tr('Siguiente'), titulo: it ? etiqueta(it) : quiz.config.titulo, pausa: !!H.pausa, atras: anteriorDiapo() >= 0,
     video: H.fase === 'slide' && videosEn(it), vidPlay: !!H.vidPlay, resp: Object.keys(H.resp).length, jug: conectados().length, codigo: H.code,
-    idx: H.idx, total: quiz.items.length, notas: H.fase === 'lobby' || H.fase === 'fin' ? '' : (it && it.notas) || '', silencio: !!SND.silencio, qr: H.modal === 'qr', fs: !!document.fullscreenElement, pedirFs: !!H.pedirFs,
+    idx: H.idx, total: quiz.items.length, notas: H.fase === 'lobby' || H.fase === 'fin' ? '' : (it && it.notas) || '', silencio: !!SND.silencio, volumen: SND.volumen, qr: H.modal === 'qr', fs: !!document.fullscreenElement, pedirFs: !!H.pedirFs,
+    num: it && esPregunta(it) ? numPregunta(H.idx) : 0, nPreg: quiz.items.filter(esPregunta).length,
     restante: H.fase === 'pregunta' ? Math.max(0, tiempoH() * 1000 - transcurrido()) : null, tiempo: H.fase === 'pregunta' ? tiempoH() : null, reloj: Date.now() - (H.inicio || Date.now()) };
   H.remotos.forEach(c => {
     try {
@@ -3764,6 +3803,7 @@ function comandoRemoto(cmd, d = {}) {
     next: avanzar, pausa: alternarPausa, mas: () => masTiempo(), saltar, atras: retroceder,
     vid: () => comandoVideo(H.vidPlay ? 'pauseVideo' : 'playVideo'), vidIni: () => ACC.vidIni && ACC.vidIni(),
     mute: () => { ACC.sonido && ACC.sonido(); actualizarRemotos(); },
+    vol: () => { SND.fijarVolumen(SND.volumen + (+d.v || 0)); if (SND.silencio && +d.v > 0) ACC.sonido && ACC.sonido(); actualizarRemotos(); },
     qr: () => alternarQR(),
     fs: alternarPantallaCompleta,
     ir: () => { const i = Math.floor(+d.i); if (H.fase !== 'pregunta' && i >= 0 && i < quiz.items.length && i !== H.idx) irA(i); },
@@ -4037,6 +4077,160 @@ function hostFin() {
     <div class="botones"><button class="big" data-a="csv">${ic('download')} ${tr('Descargar resultados')}</button><button class="pri big" data-a="inicio">${ic('home')} ${tr('Volver al inicio')}</button></div>`;
 }
 
+/* =================== MODERADOR Y PANTALLA ===================
+   El profesor maneja todo desde su teléfono o tablet; otro equipo (computador del proyector o TV) solo hace de pantalla.
+   Emparejamiento en cualquiera de los dos sentidos con un código de 6 números (PeerJS):
+   · el moderador muestra su código (peer «mod-…») y la pantalla lo escribe, o
+   · la pantalla muestra su código (peer «pant-…») y el moderador lo escribe.
+   El moderador envía el quiz (con idioma, sonido, volumen y PIN); la pantalla lo presenta (sin guardarlo), aprueba
+   ese dispositivo como control remoto y le devuelve el enlace del control remoto, al que el moderador pasa solo.
+   Cada código sirve para una sola conexión: si una segunda pantalla (o un segundo moderador) intenta usarlo, se rechaza. */
+const cod6 = () => String(Math.floor(100000 + Math.random() * 900000));
+const cod6txt = c => c.replace(/(\d{3})(\d{3})/, '$1 $2');
+function devRemoto() { try { let d = localStorage.getItem('quiziglesia.remDev'); if (!d) { d = tokenSeguro(); localStorage.setItem('quiziglesia.remDev', d); } return d; } catch (_) { return tokenSeguro(); } }
+function iniciarPresentacion() {
+  if (!quiz.items.length) { alert('El quiz está vacío.'); return; }
+  const modo = quiz.config.modoPresentar || 'preguntar';
+  if (modo === 'pantalla') return vistaPresentar();
+  if (modo === 'moderador') return vistaModerador();
+  $('#capa')?.remove();
+  document.body.insertAdjacentHTML('beforeend', `<div class="capa" id="capa"><div class="card imp">
+    <div class="imp-cab"><h2>${ic('play_circle', 'fill')} ¿Cómo quieres presentar?</h2><button data-a="presCerrar" aria-label="Cerrar">${ic('close')}</button></div>
+    <div class="ppt-op">
+      <button class="ppt-card" data-a="presModo" data-v="pantalla"><b>${ic('tv')} En esta pantalla</b><span>Este equipo muestra el quiz en el proyector o TV. Puedes usar tu celular como control remoto.</span></button>
+      <button class="ppt-card" data-a="presModo" data-v="moderador"><b>${ic('tablet_android')} Moderar desde este dispositivo</b><span>Manejas todo desde aquí (teléfono o tablet, con notas y vista previa) y otro equipo hace de pantalla.</span></button>
+    </div>
+    <label class="chkf"><input type="checkbox" id="presRecordar"> Recordar mi elección para este quiz (se cambia en Configuración)</label></div></div>`);
+  Object.assign(GLOBAL, {
+    presCerrar: () => $('#capa')?.remove(),
+    presModo: el => { if ($('#presRecordar')?.checked) { quiz.config.modoPresentar = el.dataset.v; guardarLocal(); } $('#capa')?.remove(); el.dataset.v === 'pantalla' ? vistaPresentar() : vistaModerador(); },
+  });
+}
+let M = null; // estado del moderador
+const estadoMod = t => { const e = $('#mEstado'); if (e) e.textContent = t; };
+function vistaModerador() {
+  detenerHost(); document.onkeydown = null; ponerIdioma('es');
+  if (M && M.peer) { try { M.peer.destroy(); } catch (_) { } }
+  const c = quiz.config;
+  M = { code: cod6(), dev: devRemoto() };
+  const url = location.origin + location.pathname;
+  app.innerHTML = `<div class="jug remoto moderador" style="--c:${esc(c.color)}"><header class="top"><div class="marca"><div class="logo">${ic('tablet_android')}</div><div><b>Modo moderador</b><small>${esc(c.titulo)}</small></div></div>
+      <button data-a="modVolver">${ic('arrow_back')} Volver</button></header>
+    <div class="mod-grid">
+      <section class="card mod-paso"><h2><span class="num">1</span> Antes de empezar</h2>
+        <label class="fld"><span>🌐 Idioma para los participantes</span><select id="mIdioma">${IDIOMAS.map(([v, n]) => `<option value="${v}" ${c.idioma === v ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+        <label class="chkf"><input type="checkbox" id="mSonidos" ${c.sonidos ? 'checked' : ''}> Efectos de sonido</label>
+        <label class="chkf"><input type="checkbox" id="mMusica" ${c.musica ? 'checked' : ''}> Música de fondo</label>
+        <label class="fld"><span>🔊 Volumen de la pantalla: <b id="mVolTxt">${Math.round(SND.volumen * 100)} %</b></span><input type="range" id="mVol" min="0" max="100" step="5" value="${Math.round(SND.volumen * 100)}"></label>
+        <label class="fld"><span>🔒 PIN del control remoto (opcional)</span><input id="mPin" inputmode="numeric" maxlength="8" value="${esc(c.pinRemoto || '')}" placeholder="Ej: 2580" autocomplete="off"></label>
+        <p class="muted">El sonido y el volumen también se pueden cambiar después desde el control remoto.</p></section>
+      <section class="card mod-paso"><h2><span class="num">2</span> Conecta la pantalla</h2>
+        <p>En el computador del proyector (o la TV) abre <b class="url">${esc(url.replace(/^https?:\/\//, ''))}</b>, toca <b>«¿Este equipo es la pantalla?»</b> y escribe este código:</p>
+        <div class="mod-cod" id="mCod">${cod6txt(M.code)}</div>
+        <p class="muted mod-o">— o —</p>
+        <label class="fld"><span>Si la pantalla ya muestra un código, escríbelo aquí:</span>
+          <div class="mod-fila"><input id="mCodPant" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri" data-a="modConectar">Conectar</button></div></label>
+        <p class="mod-estado" id="mEstado">⏳ Preparando…</p></section>
+    </div></div>`;
+  const guardarCfg = () => { c.idioma = $('#mIdioma').value; c.sonidos = $('#mSonidos').checked; c.musica = $('#mMusica').checked; c.pinRemoto = $('#mPin').value.replace(/\D/g, '').slice(0, 8); guardarLocal(); };
+  app.querySelectorAll('#mIdioma,#mSonidos,#mMusica,#mPin').forEach(e => e.onchange = guardarCfg);
+  $('#mVol').oninput = e => { SND.fijarVolumen(e.target.value / 100); $('#mVolTxt').textContent = e.target.value + ' %'; };
+  ACC = {
+    modVolver: () => { try { M.peer && M.peer.destroy(); } catch (_) { } M = null; vistaInicio(); },
+    modConectar: () => {
+      guardarCfg();
+      const v = ($('#mCodPant').value || '').replace(/\D/g, ''); if (v.length !== 6) { estadoMod('⚠️ El código de la pantalla tiene 6 números.'); return; }
+      if (!M.peer || !M.peer.open) return estadoMod('⏳ Todavía conectando… inténtalo en unos segundos.');
+      estadoMod('⏳ Conectando con la pantalla…'); emparejarMod(M.peer.connect(PREFIJO + 'pant-' + v, { reliable: true }));
+    },
+  };
+  $('#mCodPant').onkeydown = e => { if (e.key === 'Enter') ACC.modConectar(); };
+  if (!window.Peer) return estadoMod('📵 No se pudo cargar la conexión. Revisa el internet de este dispositivo.');
+  const abrir = () => {
+    M.peer = new Peer(PREFIJO + 'mod-' + M.code, opcionesPeer(c));
+    M.peer.on('open', () => estadoMod('🟢 Esperando la pantalla…'));
+    M.peer.on('error', e => {
+      if (e.type === 'unavailable-id') { M.code = cod6(); $('#mCod').textContent = cod6txt(M.code); try { M.peer.destroy(); } catch (_) { } abrir(); }
+      else if (e.type === 'peer-unavailable') estadoMod('🔍 No se encontró esa pantalla. Revisa el código.');
+      else estadoMod('📵 Problema de conexión. Revisa el internet.');
+    });
+    M.peer.on('connection', conn => { guardarCfg(); emparejarMod(conn); });
+  };
+  abrir();
+  if ('wakeLock' in navigator) navigator.wakeLock.request('screen').catch(() => { });
+}
+function emparejarMod(conn) {
+  const hola = () => {
+    if (M.emparejado && M.conn !== conn) { try { conn.send({ t: 'mod-ocupado' }); setTimeout(() => conn.close(), 300); } catch (_) { } return; } // un solo par
+    M.emparejado = true; M.conn = conn;
+    estadoMod('📤 Enviando el quiz a la pantalla…');
+    try { sessionStorage.setItem('quiziglesia.remPin', String(quiz.config.pinRemoto || '')); } catch (_) { }
+    conn.send({ t: 'mod-hola', quiz: JSON.stringify(quiz), dev: M.dev, nombre: tr('Moderador'), vol: SND.volumen });
+  };
+  if (conn.open) hola(); else conn.on('open', hola);
+  conn.on('data', d => {
+    if (!d) return;
+    if (d.t === 'mod-ocupado') { if (M.conn === conn) M.emparejado = false; estadoMod('🚫 Esa pantalla ya está conectada con otro dispositivo.'); }
+    else if (d.t === 'mod-listo' && d.url) { M.listo = true; estadoMod('✅ ¡Conectado! Abriendo la vista de moderador…'); setTimeout(() => { location.href = d.url; }, 400); }
+  });
+  conn.on('close', () => { if (M && M.conn === conn && !M.listo) { M.emparejado = false; estadoMod('🔌 Se cortó la conexión con la pantalla. Vuelve a intentarlo.'); } });
+}
+/* ----- Equipo que hace de pantalla ----- */
+function vistaPantalla() {
+  detenerHost(); document.onkeydown = null; $('#cookies')?.remove();
+  const S = { code: cod6(), ocupado: false };
+  app.innerHTML = `<div class="pantalla-esp"><div class="card pe-card">
+      <div class="logo">${ic('cast')}</div><h1>Modo pantalla</h1>
+      <p>Escribe el código que aparece en el teléfono o tablet del profesor:</p>
+      <div class="mod-fila"><input id="pCod" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri big" data-a="pConectar">Conectar</button></div>
+      <p class="muted">— o escribe este código en el dispositivo del profesor —</p>
+      <div class="mod-cod" id="pMiCod">${cod6txt(S.code)}</div>
+      <p class="mod-estado" id="pEstado">⏳ Preparando…</p>
+      <div class="botones"><button data-a="pFs">${ic('fullscreen')} Pantalla completa</button><button data-a="pVolver">Volver al inicio</button></div></div></div>`;
+  const est = t => { const e = $('#pEstado'); if (e) e.textContent = t; };
+  ACC = {
+    pVolver: () => { try { S.peer && S.peer.destroy(); } catch (_) { } location.href = location.pathname; },
+    pFs: () => document.documentElement.requestFullscreen?.().catch(() => { }),
+    pConectar: () => {
+      const v = ($('#pCod').value || '').replace(/\D/g, ''); if (v.length !== 6) return est('⚠️ El código tiene 6 números.');
+      document.documentElement.requestFullscreen?.().catch(() => { }); // este clic permite la pantalla completa
+      if (!S.peer || !S.peer.open) return est('⏳ Todavía conectando… inténtalo en unos segundos.');
+      est('⏳ Conectando con el profesor…'); recibirMod(S.peer.connect(PREFIJO + 'mod-' + v, { reliable: true }));
+    },
+  };
+  $('#pCod').onkeydown = e => { if (e.key === 'Enter') ACC.pConectar(); };
+  function recibirMod(conn) {
+    conn.on('data', d => {
+      if (!d || d.t !== 'mod-hola') return;
+      if (S.ocupado) { try { conn.send({ t: 'mod-ocupado' }); setTimeout(() => conn.close(), 300); } catch (_) { } return; } // ya tiene profesor
+      let q; try { q = normalizarQuiz(JSON.parse(d.quiz)); } catch (_) { return; }
+      S.ocupado = true; SOLO_PANTALLA = true; quiz = q;
+      if (typeof d.vol === 'number') SND.fijarVolumen(d.vol);
+      vistaPresentar();
+      if (!H) return;
+      if (!document.fullscreenElement && quiz.config.pantallaCompleta !== false) H.pedirFs = true;
+      const dev = String(d.dev || '').slice(0, 40); H.remOk.add(dev); recordarRemoto(dev);
+      let n = 0; const esperar = setInterval(() => { // esperar a que la sala esté abierta para dar el enlace
+        if (!H) return clearInterval(esperar);
+        if (H.estado === 'ok' || ++n > 60) { clearInterval(esperar); try { conn.send({ t: 'mod-listo', url: urlRemoto() }); } catch (_) { } renderHost(); }
+      }, 250);
+    });
+  }
+  window.__recibirMod = recibirMod; // para pruebas
+  if (!window.Peer) return est('📵 No se pudo cargar la conexión. Revisa el internet de este equipo.');
+  const abrir = () => {
+    S.peer = new Peer(PREFIJO + 'pant-' + S.code, opcionesPeer());
+    S.peer.on('open', () => est('🟢 Esperando al profesor…'));
+    S.peer.on('error', e => {
+      if (e.type === 'unavailable-id') { S.code = cod6(); $('#pMiCod').textContent = cod6txt(S.code); try { S.peer.destroy(); } catch (_) { } abrir(); }
+      else if (e.type === 'peer-unavailable') est('🔍 No se encontró ese código. Revisa que sea el del dispositivo del profesor.');
+      else if (!S.ocupado) est('📵 Problema de conexión. Revisa el internet.');
+    });
+    S.peer.on('connection', conn => recibirMod(conn));
+  };
+  abrir();
+}
+
 /* =================== CONTROL REMOTO (celular del presentador) =================== */
 let R = null;
 function vistaRemoto(code, k) {
@@ -4052,6 +4246,7 @@ function vistaRemoto(code, k) {
   ACC = {
     rc: el => enviar(el.dataset.c),
     rIr: el => { if (R.st && R.st.fase !== 'pregunta') enviar('ir', { i: +el.dataset.i }); },
+    rVol: el => enviar('vol', { v: +el.dataset.v }),
     rZoom: el => { R.zoom = Math.min(2.2, Math.max(0.8, R.zoom + (+el.dataset.v))); try { localStorage.setItem('quiziglesia.notasZoom', R.zoom); } catch (_) { } const n = $('#rNotas'); if (n) n.style.fontSize = R.zoom + 'rem'; },
     reintentar: () => location.reload(),
     rPin: () => { const v = ($('#rPin')?.value || '').trim(); if (v) { pintarRemoto(tr('⏳ Conectando…')); R.hola(v); } },
@@ -4065,7 +4260,7 @@ function vistaRemoto(code, k) {
     c.on('open', () => R.hola());
     c.on('data', d => {
       if (d.t === 'rstate') { R.st = d; R.recibido = Date.now(); pintarRemoto(); }
-      else if (d.t === 'rlista') { R.items = d.items || []; R.titulo = d.titulo; R.color = d.color; if (d.idioma) ponerIdioma(d.idioma); }
+      else if (d.t === 'rlista') { R.items = d.items || []; R.titulo = d.titulo; R.color = d.color; }
       else if (d.t === 'rprev') R.prev = d;
       else if (d.t === 'rerror') { R.fin = true; pintarRemoto(tr('🔒 Este enlace ya no es válido. Escanea el código nuevo desde la pantalla.')); }
       else if (d.t === 'rpin') pintarPin(d.error);
@@ -4078,6 +4273,12 @@ function vistaRemoto(code, k) {
   if ('wakeLock' in navigator) navigator.wakeLock.request('screen').catch(() => { });
   clearInterval(R.tic); R.tic = setInterval(relojRemoto, 250);
 }
+function subRemoto(st) { // misma leyenda que la pantalla, pero en el idioma del control remoto
+  const ab = { a: st.num, b: st.nPreg };
+  return { lobby: tr('Sala de espera'), slide: tr('Diapositiva · {a} de {b}', { a: st.idx + 1, b: st.total }), pregunta: tr('Pregunta {a} de {b}', ab),
+    revelar: tr('Pregunta {a} de {b} · respuesta', ab), ranking: tr('Ranking'), fin: tr('Resultados finales') }[st.fase] || st.sub || '';
+}
+const btnRemoto = st => tr(st.fase === 'pregunta' ? 'Mostrar respuesta' : st.fase === 'lobby' ? 'Comenzar' : 'Siguiente');
 const mmss = ms => { const t = Math.max(0, Math.floor(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
 function relojRemoto() {
   const st = R && R.st; if (!st) return;
@@ -4115,11 +4316,11 @@ function pintarRemoto(msg, sinBoton) {
   app.innerHTML = `<div class="jug remoto" style="--c:${esc(R.color || '#180157')}">${cab}
     <div class="r-grid">
       <section class="r-actual">
-        <div class="r-sub"><span class="badge mag">${esc(st.sub || '')}</span><span class="r-timer" id="rTimer" hidden>${ic('timer')}<b></b></span></div>
+        <div class="r-sub"><span class="badge mag">${esc(subRemoto(st))}</span><span class="r-timer" id="rTimer" hidden>${ic('timer')}<b></b></span></div>
         <div class="r-prev">${previaRemoto(cur, st.fase)}</div>
         ${st.pedirFs && !st.fs ? `<p class="aviso r-aviso">${ic('touch_app')} ${tr('El navegador pide un clic o una tecla en el computador para la pantalla completa. Si usas un presentador inalámbrico, presiona cualquier botón.')}</p>` : ''}
         <p class="muted r-estado">${enPreg || st.fase === 'revelar' ? tr('{a} / {b} respuestas', { a: st.resp, b: st.jug }) : tr('Jugadores conectados: {n}', { n: st.jug })}${st.pausa ? ` · <b>${tr('en pausa')}</b>` : ''}</p>
-        ${st.fase !== 'fin' ? `<button class="pri big r-main" data-a="rc" data-c="next">${esc(st.btn)} ${ic('arrow_forward')}</button>` : `<h2>${tr('¡Fin del quiz! 🎉')}</h2>`}
+        ${st.fase !== 'fin' ? `<button class="pri big r-main" data-a="rc" data-c="next">${esc(btnRemoto(st))} ${ic('arrow_forward')}</button>` : `<h2>${tr('¡Fin del quiz! 🎉')}</h2>`}
         <div class="r-fila">
           ${st.atras ? b('atras', 'arrow_back', tr('Anterior')) : ''}
           ${enPreg ? b('pausa', st.pausa ? 'play_arrow' : 'pause', st.pausa ? tr('Seguir') : tr('Pausar')) + `<button data-a="rc" data-c="mas">+10 s</button>` + b('saltar', 'skip_next', tr('Saltar')) : ''}
@@ -4128,6 +4329,8 @@ function pintarRemoto(msg, sinBoton) {
           ${b('fs', st.fs ? 'fullscreen_exit' : 'fullscreen', st.fs ? tr('Salir de pantalla completa') : tr('Pantalla completa'), st.fs ? 'on' : '')}
           ${b('mute', st.silencio ? 'volume_off' : 'volume_up', st.silencio ? tr('Activar sonido') : tr('Silenciar'), st.silencio ? 'on' : '')}
         </div>
+        <div class="r-vol"><span>${ic('volume_down')} ${tr('Volumen')}</span><button data-a="rVol" data-v="-0.1" aria-label="${tr('Bajar volumen')}">−</button>
+          <b>${st.silencio ? ic('volume_off') : Math.round((st.volumen ?? 0.7) * 100) + ' %'}</b><button data-a="rVol" data-v="0.1" aria-label="${tr('Subir volumen')}">+</button></div>
       </section>
       <section class="r-lado">
         <div class="card r-notas-card"><div class="r-notas-cab"><b>${ic('speaker_notes')} ${tr('Notas')}</b><span class="sp"></span>
