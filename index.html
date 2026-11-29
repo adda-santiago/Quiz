@@ -591,6 +591,7 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .mod-estado.mal{color:var(--error,#BA1A1A)}
 .mod-ayuda{text-align:left;font-size:.9rem;margin:0;display:flex;flex-direction:column;gap:8px;width:100%}
 .mod-ayuda[hidden]{display:none}
+.mod-alt{width:100%}.mod-alt summary{cursor:pointer;font-weight:600;color:var(--on-s-var);text-align:center;padding:6px 0}
 .diag summary{cursor:pointer;font-weight:600;color:var(--on-s-var)}
 .diag pre{white-space:pre-wrap;font-size:.72rem;line-height:1.35;background:var(--s-low);border-radius:8px;padding:8px;max-height:260px;overflow:auto;text-align:left;margin:6px 0}
 .mod-tip{font-size:.85rem;text-align:center;margin:0}
@@ -4175,11 +4176,10 @@ function vistaModerador() {
         <label class="fld"><span>🔒 PIN del control remoto (opcional)</span><input id="mPin" inputmode="numeric" maxlength="8" value="${esc(c.pinRemoto || '')}" placeholder="Ej: 2580" autocomplete="off"></label>
         <p class="muted">El sonido y el volumen también se pueden cambiar después desde el control remoto.</p></section>
       <section class="card mod-paso"><h2><span class="num">2</span> Conecta la pantalla</h2>
-        <p>En el computador del proyector (o la TV) abre <b class="url">${esc(url.replace(/^https?:\/\//, ''))}</b>, toca <b>«¿Este equipo es la pantalla?»</b> y escribe este código:</p>
-        <div class="mod-cod" id="mCod">${cod6txt(M.code)}</div>
-        <p class="muted mod-o">— o —</p>
-        <label class="fld"><span>Si la pantalla ya muestra un código, escríbelo aquí:</span>
-          <div class="mod-fila"><input id="mCodPant" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri" data-a="modConectar">Conectar</button></div></label>
+        <p>En el computador del proyector (o la TV) abre <b class="url">${esc(url.replace(/^https?:\/\//, ''))}</b> y toca <b>«¿Este equipo es la pantalla?»</b>. Aparecerá un código: escríbelo aquí.</p>
+        <div class="mod-fila"><input id="mCodPant" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri" data-a="modConectar">Conectar</button></div>
+        <details class="mod-alt"><summary>Otra forma: escribir un código en la pantalla</summary>
+          <p class="muted">En la pantalla, escribe este código en «Conectar»:</p><div class="mod-cod" id="mCod">${cod6txt(M.code)}</div></details>
         <p class="mod-estado" id="mEstado">⏳ Preparando…</p>
         <div class="mod-ayuda" id="mAyuda" hidden><p class="aviso">${TXT_RED}</p>${detallesDiag()}</div>
         <p class="muted mod-tip">💡 Mantén esta pantalla encendida mientras conectas.</p></section>
@@ -4188,13 +4188,11 @@ function vistaModerador() {
   app.querySelectorAll('#mIdioma,#mSonidos,#mMusica,#mPin').forEach(e => e.onchange = guardarCfg);
   $('#mVol').oninput = e => { SND.fijarVolumen(e.target.value / 100); $('#mVolTxt').textContent = e.target.value + ' %'; };
   ACC = {
-    modVolver: () => { try { M.peer && M.peer.destroy(); } catch (_) { } M = null; vistaInicio(); },
+    modVolver: () => { try { M.peer && M.peer.destroy(); M.salida && M.salida.destroy(); } catch (_) { } M = null; vistaInicio(); },
     modConectar: async () => {
       guardarCfg();
       const v = ($('#mCodPant').value || '').replace(/\D/g, ''); if (v.length !== 6) { estadoMod('⚠️ El código de la pantalla tiene 6 números.', true); return; }
       if (M.emparejado) return;
-      estadoMod('⏳ Revisando la conexión…');
-      if (!(await peerVivo(M.peer))) return estadoMod('📵 Este dispositivo no logra conectarse al servidor. Revisa su internet y vuelve a intentar.', true);
       conectarMod(v, 1);
     },
   };
@@ -4212,21 +4210,37 @@ function vistaModerador() {
     });
     mantenerPeer(M.peer);
     M.peer.on('connection', conn => { guardarCfg(); emparejarMod(conn); });
+    if (!M.vis) { M.vis = true; let oculto = 0;
+      document.addEventListener('visibilitychange', () => {
+        if (!M || M.emparejado || !M.peer || M.peer.destroyed) return;
+        if (document.hidden) { oculto = Date.now(); return; }
+        if (oculto && Date.now() - oculto > 2000) { diag('moderador: volvió a primer plano, se renueva el enlace'); try { M.peer.disconnect(); } catch (_) { } setTimeout(() => { try { M.peer.reconnect(); } catch (_) { } }, 400); }
+      }); }
   };
   abrir();
   if ('wakeLock' in navigator) navigator.wakeLock.request('screen').catch(() => { });
 }
-function conectarMod(codPant, intento) { // el moderador llama a la pantalla (con reintentos)
+function conectarMod(codPant, intento) { // el moderador llama a la pantalla con una conexión NUEVA en cada intento (como el control remoto)
   estadoMod(intento > 1 ? `⏳ Reintentando (${intento} de 3)…` : '⏳ Conectando con la pantalla…');
-  diag(`moderador ${M.peer.id} → conectar con pantalla ${codPant} (intento ${intento})`);
-  const conn = M.peer.connect(PREFIJO + 'pant-' + codPant, { reliable: true, serialization: 'json' });
-  emparejarMod(conn);
-  setTimeout(() => {
-    if (!M || M.listo || conn.open || conn._abrio) return;
-    diag('intento ' + intento + ': no se abrió en 15 s'); resumenIce(conn).then(diag);
-    try { conn.close(); } catch (_) { }
-    if (M.conn === conn) M.emparejado = false;
-    if (intento < 3) peerVivo(M.peer).then(ok => ok ? conectarMod(codPant, intento + 1) : estadoMod('📵 Se perdió la conexión con el servidor. Revisa el internet.', true));
+  try { M.salida && M.salida.destroy(); } catch (_) { }
+  const p = M.salida = new Peer(opcionesPeer(quiz.config)); // peer recién creado: evita enlaces «congelados» del teléfono
+  let conn = null;
+  p.on('open', id => {
+    diag(`moderador (nuevo ${id}) → conectar con pantalla ${codPant} (intento ${intento})`);
+    conn = p.connect(PREFIJO + 'pant-' + codPant, { reliable: true, serialization: 'json' });
+    emparejarMod(conn);
+  });
+  p.on('error', e => {
+    diag('moderador (salida): error del peer ' + e.type);
+    if (e.type === 'peer-unavailable') { clearTimeout(M.tSalida); M.emparejado = false; estadoMod('🔍 No se encontró esa pantalla. Revisa el código y que la pantalla siga abierta.', true); }
+  });
+  clearTimeout(M.tSalida);
+  M.tSalida = setTimeout(() => {
+    if (!M || M.listo || (conn && (conn.open || conn._abrio))) return;
+    diag('intento ' + intento + ': no se abrió en 15 s'); if (conn) resumenIce(conn).then(diag);
+    try { conn && conn.close(); p.destroy(); } catch (_) { }
+    if (conn && M.conn === conn) M.emparejado = false;
+    if (intento < 3) conectarMod(codPant, intento + 1);
     else estadoMod('🚫 No se pudo conectar con la pantalla.', true);
   }, 15000);
 }
@@ -4269,10 +4283,10 @@ function vistaPantalla() {
   const S = { code: cod6(), ocupado: false };
   app.innerHTML = `<div class="pantalla-esp"><div class="card pe-card">
       <div class="logo">${ic('cast')}</div><h1>Modo pantalla</h1>
-      <p>Escribe el código que aparece en el teléfono o tablet del profesor:</p>
-      <div class="mod-fila"><input id="pCod" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri big" data-a="pConectar">Conectar</button></div>
-      <p class="muted">— o escribe este código en el dispositivo del profesor —</p>
+      <p>Escribe este código en el teléfono o tablet del profesor (modo moderador):</p>
       <div class="mod-cod" id="pMiCod">${cod6txt(S.code)}</div>
+      <details class="mod-alt"><summary>Otra forma: escribir aquí el código del profesor</summary>
+        <div class="mod-fila"><input id="pCod" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri big" data-a="pConectar">Conectar</button></div></details>
       <p class="mod-estado" id="pEstado">⏳ Preparando…</p>
       <div class="mod-ayuda" id="pAyuda" hidden><p class="aviso">${TXT_RED}</p>${detallesDiag()}</div>
       <div class="botones"><button data-a="pFs">${ic('fullscreen')} Pantalla completa</button><button data-a="pVolver">Volver al inicio</button></div></div></div>`;
