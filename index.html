@@ -589,7 +589,10 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .mod-fila{display:flex;gap:8px;width:100%}.mod-fila input{flex:1;font-family:var(--mono);font-size:1.4rem;letter-spacing:.2em;text-align:center;min-width:0}
 .mod-estado{font-weight:600;text-align:center;margin:4px 0 0}
 .mod-estado.mal{color:var(--error,#BA1A1A)}
-.mod-ayuda{text-align:left;font-size:.9rem;margin:0}
+.mod-ayuda{text-align:left;font-size:.9rem;margin:0;display:flex;flex-direction:column;gap:8px;width:100%}
+.mod-ayuda[hidden]{display:none}
+.diag summary{cursor:pointer;font-weight:600;color:var(--on-s-var)}
+.diag pre{white-space:pre-wrap;font-size:.72rem;line-height:1.35;background:var(--s-low);border-radius:8px;padding:8px;max-height:260px;overflow:auto;text-align:left;margin:6px 0}
 .mod-tip{font-size:.85rem;text-align:center;margin:0}
 .url{color:var(--secondary,#006780);overflow-wrap:anywhere}
 .pantalla-esp{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:linear-gradient(135deg,#180157,#2D1E6B 55%,#A21CAF)}
@@ -4114,7 +4117,7 @@ function iniciarPresentacion() {
    · antes de conectar se verifica que el enlace esté vivo;
    · cada intento tiene un límite de tiempo y se reintenta; se informa el estado de la conexión (ICE);
    · el quiz se envía en partes (con avance en %) para que funcione aunque tenga imágenes pesadas. */
-const PARTE = 48000;
+const PARTE = 5000; // caracteres por mensaje: con serialización JSON cada mensaje debe pesar menos de ~16 KB (UTF-8)
 function peerVivo(peer) { // reconecta con el servidor si hace falta; resuelve cuando el peer está abierto
   return new Promise(res => {
     if (!peer || peer.destroyed) return res(false);
@@ -4127,14 +4130,31 @@ function mantenerPeer(peer, alCaer) { // el peer vuelve solo al servidor si se c
   peer.on('disconnected', () => { alCaer && alCaer(); setTimeout(() => { try { if (!peer.destroyed && peer.disconnected) peer.reconnect(); } catch (_) { } }, 500); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !peer.destroyed && peer.disconnected) { try { peer.reconnect(); } catch (_) { } } });
 }
+/* Registro técnico del emparejamiento (se ve con «Ver detalles técnicos» cuando algo falla) */
+const DIAG = [], T0 = Date.now();
+function diag(m) { DIAG.push(((Date.now() - T0) / 1000).toFixed(1) + ' s · ' + m); if (DIAG.length > 80) DIAG.shift(); const e = $('#diagTxt'); if (e) e.textContent = DIAG.join('\n'); }
+function resumenIce(conn) { // tipos de candidatos (host = red local, srflx = internet, relay = servidor de respaldo TURN)
+  const pc = conn.peerConnection; if (!pc || !pc.getStats) return Promise.resolve('sin datos');
+  return pc.getStats().then(st => {
+    const cont = { local: {}, remoto: {}, pares: {} };
+    st.forEach(r => {
+      if (r.type === 'local-candidate') cont.local[r.candidateType] = (cont.local[r.candidateType] || 0) + 1;
+      if (r.type === 'remote-candidate') cont.remoto[r.candidateType] = (cont.remoto[r.candidateType] || 0) + 1;
+      if (r.type === 'candidate-pair') cont.pares[r.state] = (cont.pares[r.state] || 0) + 1;
+    });
+    const f = o => Object.entries(o).map(([k, v]) => k + '×' + v).join(', ') || 'ninguno';
+    return `candidatos propios: ${f(cont.local)} · del otro equipo: ${f(cont.remoto)} · pares: ${f(cont.pares)}`;
+  }).catch(e => 'getStats: ' + e.message);
+}
 function vigilarIce(conn, alCambiar) { // estado de la conexión directa entre los dos equipos
   let ultimo = '', n = 0;
   const t = setInterval(() => {
     const pc = conn.peerConnection, e = pc ? pc.iceConnectionState : '';
-    if (e && e !== ultimo) { ultimo = e; alCambiar(e); }
-    if (conn.open || e === 'failed' || ++n > 120) clearInterval(t);
+    if (e && e !== ultimo) { ultimo = e; diag('ICE: ' + e + (pc ? ' (señalización: ' + pc.signalingState + ')' : '')); alCambiar(e); if (e === 'failed' || e === 'disconnected') resumenIce(conn).then(diag); }
+    if (conn.open || e === 'failed' || ++n > 120) { clearInterval(t); if (!conn.open && n > 120) resumenIce(conn).then(r => diag('sin abrir tras 30 s · ' + r)); }
   }, 250);
 }
+const detallesDiag = () => `<details class="diag"><summary>Ver detalles técnicos</summary><pre id="diagTxt">${esc(DIAG.join('\n'))}</pre><p class="muted">Si no conecta, saca una captura de esto y envíala.</p></details>`;
 const TXT_RED = 'Revisa que los dos equipos tengan internet. Si uno está en el wifi de la iglesia y el otro en datos móviles (o al revés), prueba con los dos en la misma red. Algunas redes wifi bloquean la conexión entre equipos: en ese caso usa los datos móviles.';
 let M = null; // estado del moderador
 const estadoMod = (t, error) => { const e = $('#mEstado'); if (e) { e.textContent = t; e.classList.toggle('mal', !!error); } const a = $('#mAyuda'); if (a) a.hidden = !error; };
@@ -4161,7 +4181,7 @@ function vistaModerador() {
         <label class="fld"><span>Si la pantalla ya muestra un código, escríbelo aquí:</span>
           <div class="mod-fila"><input id="mCodPant" inputmode="numeric" maxlength="7" placeholder="000 000" autocomplete="off"><button class="pri" data-a="modConectar">Conectar</button></div></label>
         <p class="mod-estado" id="mEstado">⏳ Preparando…</p>
-        <p class="aviso mod-ayuda" id="mAyuda" hidden>${TXT_RED}</p>
+        <div class="mod-ayuda" id="mAyuda" hidden><p class="aviso">${TXT_RED}</p>${detallesDiag()}</div>
         <p class="muted mod-tip">💡 Mantén esta pantalla encendida mientras conectas.</p></section>
     </div></div>`;
   const guardarCfg = () => { c.idioma = $('#mIdioma').value; c.sonidos = $('#mSonidos').checked; c.musica = $('#mMusica').checked; c.pinRemoto = $('#mPin').value.replace(/\D/g, '').slice(0, 8); guardarLocal(); };
@@ -4182,8 +4202,10 @@ function vistaModerador() {
   if (!window.Peer) return estadoMod('📵 No se pudo cargar la conexión. Revisa el internet de este dispositivo.', true);
   const abrir = () => {
     M.peer = new Peer(PREFIJO + 'mod-' + M.code, opcionesPeer(c));
-    M.peer.on('open', () => { if (!M.emparejado) estadoMod('🟢 Esperando la pantalla…'); });
+    M.peer.on('open', id => { diag('moderador: servidor OK, id ' + id); if (!M.emparejado) estadoMod('🟢 Esperando la pantalla…'); });
+    M.peer.on('disconnected', () => diag('moderador: se perdió el servidor, reconectando'));
     M.peer.on('error', e => {
+      diag('moderador: error del peer ' + e.type);
       if (e.type === 'unavailable-id') { M.code = cod6(); $('#mCod').textContent = cod6txt(M.code); try { M.peer.destroy(); } catch (_) { } abrir(); }
       else if (e.type === 'peer-unavailable') { M.emparejado = false; estadoMod('🔍 No se encontró esa pantalla. Revisa el código y que la pantalla siga abierta.', true); }
       else if (e.type !== 'disconnected' && e.type !== 'network') estadoMod('📵 Problema de conexión (' + e.type + ').', true);
@@ -4196,10 +4218,12 @@ function vistaModerador() {
 }
 function conectarMod(codPant, intento) { // el moderador llama a la pantalla (con reintentos)
   estadoMod(intento > 1 ? `⏳ Reintentando (${intento} de 3)…` : '⏳ Conectando con la pantalla…');
-  const conn = M.peer.connect(PREFIJO + 'pant-' + codPant, { reliable: true });
+  diag(`moderador ${M.peer.id} → conectar con pantalla ${codPant} (intento ${intento})`);
+  const conn = M.peer.connect(PREFIJO + 'pant-' + codPant, { reliable: true, serialization: 'json' });
   emparejarMod(conn);
   setTimeout(() => {
-    if (!M || M.listo || conn.open) return;
+    if (!M || M.listo || conn.open || conn._abrio) return;
+    diag('intento ' + intento + ': no se abrió en 15 s'); resumenIce(conn).then(diag);
     try { conn.close(); } catch (_) { }
     if (M.conn === conn) M.emparejado = false;
     if (intento < 3) peerVivo(M.peer).then(ok => ok ? conectarMod(codPant, intento + 1) : estadoMod('📵 Se perdió la conexión con el servidor. Revisa el internet.', true));
@@ -4208,7 +4232,9 @@ function conectarMod(codPant, intento) { // el moderador llama a la pantalla (co
 }
 function emparejarMod(conn) {
   vigilarIce(conn, e => { if (!conn.open && M && !M.listo) { if (e === 'checking') estadoMod('🔗 Buscando un camino entre los dos equipos…'); if (e === 'failed') estadoMod('🚫 Los dos equipos no logran verse en esta red.', true); } });
+  diag('moderador: conexión con ' + conn.peer + ' (' + (conn.serialization || '') + ')');
   const hola = async () => {
+    conn._abrio = true; diag('moderador: canal abierto');
     if (M.emparejado && M.conn !== conn) { try { conn.send({ t: 'mod-ocupado' }); setTimeout(() => conn.close(), 300); } catch (_) { } return; } // un solo par
     M.emparejado = true; M.conn = conn;
     try { sessionStorage.setItem('quiziglesia.remPin', String(quiz.config.pinRemoto || '')); } catch (_) { }
@@ -4224,7 +4250,8 @@ function emparejarMod(conn) {
       }
       conn.send({ t: 'mod-fin' });
       estadoMod('⏳ La pantalla está abriendo el quiz…');
-    } catch (e) { M.emparejado = false; estadoMod('🚫 No se pudo enviar el quiz (' + (e.message || e) + ').', true); }
+      diag('moderador: quiz enviado (' + n + ' partes, ' + Math.round(txt.length / 1024) + ' KB)');
+    } catch (e) { M.emparejado = false; diag('moderador: error al enviar ' + (e.message || e)); estadoMod('🚫 No se pudo enviar el quiz (' + (e.message || e) + ').', true); }
   };
   if (conn.open) hola(); else conn.on('open', hola);
   conn.on('data', d => {
@@ -4233,8 +4260,8 @@ function emparejarMod(conn) {
     else if (d.t === 'mod-avance') estadoMod(`📥 La pantalla recibió ${d.pct} %…`);
     else if (d.t === 'mod-listo' && d.url) { M.listo = true; estadoMod('✅ ¡Conectado! Abriendo la vista de moderador…'); setTimeout(() => { location.href = d.url; }, 400); }
   });
-  conn.on('error', e => estadoMod('🚫 Error de conexión: ' + (e.type || e.message || e), true));
-  conn.on('close', () => { if (M && M.conn === conn && !M.listo) { M.emparejado = false; estadoMod('🔌 Se cortó la conexión con la pantalla. Vuelve a intentarlo.', true); } });
+  conn.on('error', e => { diag('moderador: error de conexión ' + (e.type || e.message || e)); estadoMod('🚫 Error de conexión: ' + (e.type || e.message || e), true); });
+  conn.on('close', () => { diag('moderador: conexión cerrada'); if (M && M.conn === conn && !M.listo) { M.emparejado = false; estadoMod('🔌 Se cortó la conexión con la pantalla. Vuelve a intentarlo.', true); } });
 }
 /* ----- Equipo que hace de pantalla ----- */
 function vistaPantalla() {
@@ -4247,7 +4274,7 @@ function vistaPantalla() {
       <p class="muted">— o escribe este código en el dispositivo del profesor —</p>
       <div class="mod-cod" id="pMiCod">${cod6txt(S.code)}</div>
       <p class="mod-estado" id="pEstado">⏳ Preparando…</p>
-      <p class="aviso mod-ayuda" id="pAyuda" hidden>${TXT_RED}</p>
+      <div class="mod-ayuda" id="pAyuda" hidden><p class="aviso">${TXT_RED}</p>${detallesDiag()}</div>
       <div class="botones"><button data-a="pFs">${ic('fullscreen')} Pantalla completa</button><button data-a="pVolver">Volver al inicio</button></div></div></div>`;
   const est = (t, error) => { const e = $('#pEstado'); if (e) { e.textContent = t; e.classList.toggle('mal', !!error); } const a = $('#pAyuda'); if (a) a.hidden = !error; };
   ACC = {
@@ -4265,10 +4292,12 @@ function vistaPantalla() {
   $('#pCod').onkeydown = e => { if (e.key === 'Enter') ACC.pConectar(); };
   function conectarPant(v, intento) { // la pantalla llama al moderador (con reintentos)
     est(intento > 1 ? `⏳ Reintentando (${intento} de 3)…` : '⏳ Conectando con el profesor…');
-    const conn = S.peer.connect(PREFIJO + 'mod-' + v, { reliable: true });
+    diag(`pantalla ${S.peer.id} → conectar con moderador ${v} (intento ${intento})`);
+    const conn = S.peer.connect(PREFIJO + 'mod-' + v, { reliable: true, serialization: 'json' });
     recibirMod(conn);
     setTimeout(() => {
-      if (S.ocupado || conn.open) return;
+      if (S.ocupado || conn.open || conn._abrio) return;
+      diag('intento ' + intento + ': no se abrió en 15 s'); resumenIce(conn).then(diag);
       try { conn.close(); } catch (_) { }
       if (intento < 3) peerVivo(S.peer).then(ok => ok ? conectarPant(v, intento + 1) : est('📵 Se perdió la conexión con el servidor. Revisa el internet.', true));
       else est('🚫 No se pudo conectar con el dispositivo del profesor. Revisa que su pantalla siga encendida con el modo moderador abierto.', true);
@@ -4277,8 +4306,10 @@ function vistaPantalla() {
   function recibirMod(conn) {
     let partes = null, n = 0, info = null, recibidas = 0;
     vigilarIce(conn, e => { if (!conn.open && !S.ocupado) { if (e === 'checking') est('🔗 Buscando un camino entre los dos equipos…'); if (e === 'failed') est('🚫 Los dos equipos no logran verse en esta red.', true); } });
-    conn.on('open', () => { if (!S.ocupado) est('🔗 Conectado con el profesor. Esperando el quiz…'); });
-    conn.on('error', e => est('🚫 Error de conexión: ' + (e.type || e.message || e), true));
+    diag('pantalla: conexión con ' + conn.peer + ' (' + (conn.serialization || '') + ')');
+    conn.on('open', () => { conn._abrio = true; diag('pantalla: canal abierto'); if (!S.ocupado) est('🔗 Conectado con el profesor. Esperando el quiz…'); });
+    conn.on('error', e => { diag('pantalla: error de conexión ' + (e.type || e.message || e)); est('🚫 Error de conexión: ' + (e.type || e.message || e), true); });
+    conn.on('close', () => { diag('pantalla: conexión cerrada'); if (conn._abrio && !S.ocupado) est('🔌 Se cortó la conexión con el profesor. Vuelve a intentarlo.', true); });
     conn.on('data', d => {
       if (!d) return;
       if (d.t === 'mod-ini') {
@@ -4310,8 +4341,10 @@ function vistaPantalla() {
   if (!window.Peer) return est('📵 No se pudo cargar la conexión. Revisa el internet de este equipo.', true);
   const abrir = () => {
     S.peer = new Peer(PREFIJO + 'pant-' + S.code, opcionesPeer());
-    S.peer.on('open', () => { if (!S.ocupado) est('🟢 Esperando al profesor…'); });
+    S.peer.on('open', id => { diag('pantalla: servidor OK, id ' + id); if (!S.ocupado) est('🟢 Esperando al profesor…'); });
+    S.peer.on('disconnected', () => diag('pantalla: se perdió el servidor, reconectando'));
     S.peer.on('error', e => {
+      diag('pantalla: error del peer ' + e.type);
       if (e.type === 'unavailable-id') { S.code = cod6(); $('#pMiCod').textContent = cod6txt(S.code); try { S.peer.destroy(); } catch (_) { } abrir(); }
       else if (e.type === 'peer-unavailable') est('🔍 No se encontró ese código. Revisa que sea el del dispositivo del profesor y que su pantalla siga encendida.', true);
       else if (!S.ocupado && e.type !== 'disconnected' && e.type !== 'network') est('📵 Problema de conexión (' + e.type + ').', true);
