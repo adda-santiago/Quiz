@@ -450,6 +450,8 @@ Abraham, an older man with brown skin, a grey beard and grey hair, wearing a lon
 
 ## 7. Isaac, Jacob y Esaú (Génesis 25–33) · `isaac-jacob`
 
+✅ **Hecha**: las 11 láminas están en la galería (`isaac-jacob-01.jpg` … `isaac-jacob-11.jpg`).
+
 **Personajes**
 - Dios: solo luz dorada radiante; el ángel que lucha con Jacob, una figura de luz dorada.
 - Isaac: ya adulto y mayor, barba y cabello blancos, túnica celeste (como el niño de la historia de Abraham).
@@ -512,4 +514,77 @@ At dawn beside a rocky river, Jacob, a young man with brown skin, dark wavy hair
 **isaac-jacob-11 · Esaú y Jacob se abrazan (Génesis 33:1-4)**
 ```
 In an open field, Esau, a strong young man with reddish hair, a red beard and hairy arms, wearing a rough brown leather tunic and carrying a hunting bow, now older, running and embracing Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, with a big hug, both brothers crying with joy, Jacob's family and flocks watching behind, Esau's men in the distance, warm golden light, forgiveness and reconciliation, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 8. José y sus hermanos (Génesis 37–50) · `jose`
+
+**Personajes**
+- Dios: solo luz dorada radiante.
+- José: joven de 17 años, piel morena, cabello oscuro rizado, sin barba; túnica larga de muchos colores. Ya adulto en Egipto: túnica de lino blanco, collar ancho de oro y anillo.
+- Sus diez hermanos mayores: pastores con barba y túnicas de tonos tierra. Benjamín: adolescente con túnica azul.
+- Jacob: el mismo de la historia anterior, ya anciano (barba gris, túnica a rayas verde oliva y crema, cayado).
+- El faraón: tocado real a rayas azul y dorado, túnica blanca y joyas de oro.
+- Pedagogía: los celos y la venta de José se muestran sin violencia; el centro es que Dios estuvo con José en cada lugar y el perdón final (Génesis 50:20).
+
+**jose-01 · José, el hijo amado, recibe una túnica de colores (Génesis 37:3-4)**
+```
+Outside the family tents, Jacob, an old man with brown skin, a grey beard and grey wavy hair, wearing an olive and cream striped robe and leaning on a wooden staff, lovingly placing a long beautiful robe of many bright colors on the shoulders of Joseph, a seventeen-year-old young man with brown skin, curly dark hair and no beard, who smiles happily, while in the background his ten older brothers, bearded shepherds with brown skin in simple earth-colored robes, watch with jealous faces and crossed arms, sheep grazing around, warm afternoon light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-02 · Los sueños de José (Génesis 37:5-11)**
+```
+Joseph, a seventeen-year-old young man with brown skin, curly dark hair and no beard, wearing a long beautiful robe of many bright colors in stripes, sleeping on a mat under the stars, above him two dreamy glowing scenes in the night sky: eleven sheaves of wheat bowing to one standing sheaf, and the sun, the moon and eleven stars bowing toward him, magical and mysterious dream atmosphere, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-03 · Sus hermanos lo echan en un pozo (Génesis 37:18-24)**
+```
+In the dry wilderness, Joseph, a seventeen-year-old young man with brown skin, curly dark hair and no beard, without his colorful robe, sitting at the bottom of an empty dry well and looking up sadly at the circle of sky, while at the top edge some of his ten older brothers, bearded shepherds with brown skin in simple earth-colored robes, look down at him, one brother holding the colorful robe, tense but not violent, a soft beam of light reaching Joseph showing God is with him, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-04 · Vendido a unos mercaderes (Génesis 37:25-28)**
+```
+A caravan of merchants with camels loaded with spices on a desert road, Joseph, a seventeen-year-old young man with brown skin, curly dark hair and no beard, walking sadly with the traders toward Egypt, looking back over his shoulder, his ten older brothers, bearded shepherds with brown skin in simple earth-colored robes, standing far behind counting silver coins, long shadows at sunset, sad but not hopeless, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-05 · José sirve en casa de Potifar (Génesis 39:1-6)**
+```
+In a rich Egyptian house with tall painted columns and palm trees, Joseph, a seventeen-year-old young man with brown skin, curly dark hair and no beard, wearing a simple white Egyptian servant's tunic, carefully managing the household, holding a clay tablet while servants carry baskets of food, an Egyptian officer watching approvingly, golden light, God blessing his work, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-06 · José en la cárcel explica sueños (Génesis 39:20–40:23)**
+```
+Inside a stone prison lit by a small window, Joseph, a seventeen-year-old young man with brown skin, curly dark hair and no beard, wearing a plain white tunic, kindly talking with two worried prisoners, a royal cupbearer and a baker, explaining their dreams, a soft warm light around Joseph showing that God is with him even there, hope in a dark place, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-07 · Los sueños del faraón (Génesis 41:1-7)**
+```
+Pharaoh, the king of Egypt, wearing a blue and gold striped royal headdress and a white linen robe with golden jewelry, sleeping in a grand Egyptian bedroom, above him a glowing dream by the Nile river: seven fat healthy cows and seven thin cows coming out of the water, and seven full golden ears of grain beside seven thin dry ones, mysterious and magical night, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-08 · José explica los sueños al faraón (Génesis 41:14-36)**
+```
+In the grand throne room of Egypt with tall columns, Joseph, a seventeen-year-old young man with brown skin, curly dark hair and no beard, now clean-shaven and in a clean white linen robe, standing before Pharaoh, the king of Egypt, wearing a blue and gold striped royal headdress and a white linen robe with golden jewelry, on his golden throne, pointing upward to show that the answer comes from God, a warm golden light shining on Joseph, Egyptian officials listening in amazement, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-09 · José, gobernador de Egipto, guarda el trigo (Génesis 41:41-49)**
+```
+Joseph as an adult Egyptian governor, a young man with brown skin, curly dark hair and no beard, wearing a white linen Egyptian robe, a wide golden collar necklace and a gold ring, riding in a golden chariot along the Nile while people bow, and in the background huge storehouses being filled with sacks and mountains of golden grain, workers carrying baskets, palm trees and pyramids far away, abundance and wisdom, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-10 · Los hermanos vienen a comprar trigo (Génesis 42:6-8)**
+```
+In an Egyptian hall, Joseph as an adult Egyptian governor, a young man with brown skin, curly dark hair and no beard, wearing a white linen Egyptian robe, a wide golden collar necklace and a gold ring, sitting on a raised seat, while his ten older brothers, bearded shepherds with brown skin in simple earth-colored robes, kneel and bow down before him without recognizing him, sacks of grain stacked around, Joseph's face showing that he recognizes them, a dream coming true, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-11 · José se da a conocer y perdona (Génesis 45:1-15)**
+```
+Joseph as an adult Egyptian governor, a young man with brown skin, curly dark hair and no beard, wearing a white linen Egyptian robe, a wide golden collar necklace and a gold ring, crying with joy and opening his arms to embrace his youngest brother Benjamin, a teenage boy in a simple blue robe, while his ten older brothers, bearded shepherds with brown skin in simple earth-colored robes, stand amazed and then come close with tears, forgiveness and family reunion in a warm Egyptian room with golden light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**jose-12 · Jacob abraza a José en Egipto (Génesis 46:28-30)**
+```
+In the green land of Goshen in Egypt, Jacob, an old man with brown skin, a grey beard and grey wavy hair, wearing an olive and cream striped robe and leaning on a wooden staff, arriving with the family caravan and embracing Joseph as an adult Egyptian governor, a young man with brown skin, curly dark hair and no beard, wearing a white linen Egyptian robe, a wide golden collar necklace and a gold ring, who runs to him with tears of joy, carts and flocks behind them, the whole family smiling, golden sunset light, a happy ending showing God's plan, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```

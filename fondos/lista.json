@@ -1145,6 +1145,105 @@
    "historias": [
     "abraham"
    ]
+  },
+  {
+   "archivo": "isaac-jacob-01.jpg",
+   "mini": "mini/isaac-jacob-01.jpg",
+   "nombre": "Nacen Esaú y Jacob",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-02.jpg",
+   "mini": "mini/isaac-jacob-02.jpg",
+   "nombre": "Esaú, el cazador, y Jacob, el tranquilo",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-03.jpg",
+   "mini": "mini/isaac-jacob-03.jpg",
+   "nombre": "Esaú vende su primogenitura",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-04.jpg",
+   "mini": "mini/isaac-jacob-04.jpg",
+   "nombre": "Jacob engaña a su padre",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-05.jpg",
+   "mini": "mini/isaac-jacob-05.jpg",
+   "nombre": "Jacob huye de casa",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-06.jpg",
+   "mini": "mini/isaac-jacob-06.jpg",
+   "nombre": "La escalera al cielo",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-07.jpg",
+   "mini": "mini/isaac-jacob-07.jpg",
+   "nombre": "Jacob conoce a Raquel",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-08.jpg",
+   "mini": "mini/isaac-jacob-08.jpg",
+   "nombre": "Jacob trabaja para Labán",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-09.jpg",
+   "mini": "mini/isaac-jacob-09.jpg",
+   "nombre": "Jacob vuelve a casa",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-10.jpg",
+   "mini": "mini/isaac-jacob-10.jpg",
+   "nombre": "Jacob lucha con el ángel",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "isaac-jacob-11.jpg",
+   "mini": "mini/isaac-jacob-11.jpg",
+   "nombre": "Esaú y Jacob se abrazan",
+   "tipo": "historia",
+   "historias": [
+    "isaac-jacob"
+   ]
   }
  ]
 }
