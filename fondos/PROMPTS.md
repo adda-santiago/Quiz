@@ -62,7 +62,7 @@ Para agregar una historia o categoría nueva, se suma al catálogo (`historias` 
 | `babel` | La torre de Babel | Génesis 11 | 8 |
 | `abraham` | Abraham y la promesa | Génesis 12–22 | 12 |
 | `isaac-jacob` | Isaac, Jacob y Esaú | Génesis 25–33 | 12 |
-| `jose` | José y sus hermanos | Génesis 37–50 | — |
+| `jose` | José y sus hermanos | Génesis 37–50 | 12 |
 | `moises-bebe` | Moisés en el río | Éxodo 2 | — |
 | `zarza` | La zarza ardiente | Éxodo 3–4 | — |
 | `plagas` | Las plagas de Egipto | Éxodo 7–12 | — |

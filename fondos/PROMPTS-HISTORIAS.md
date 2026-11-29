@@ -521,6 +521,8 @@ In an open field, Esau, a strong young man with reddish hair, a red beard and ha
 
 ## 8. José y sus hermanos (Génesis 37–50) · `jose`
 
+✅ **Hecha**: las 12 láminas están en la galería (`jose-01.jpg` … `jose-12.jpg`).
+
 **Personajes**
 - Dios: solo luz dorada radiante.
 - José: joven de 17 años, piel morena, cabello oscuro rizado, sin barba; túnica larga de muchos colores. Ya adulto en Egipto: túnica de lino blanco, collar ancho de oro y anillo.

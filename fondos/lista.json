@@ -1244,6 +1244,114 @@
    "historias": [
     "isaac-jacob"
    ]
+  },
+  {
+   "archivo": "jose-01.jpg",
+   "mini": "mini/jose-01.jpg",
+   "nombre": "José recibe la túnica de colores",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-02.jpg",
+   "mini": "mini/jose-02.jpg",
+   "nombre": "Los sueños de José",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-03.jpg",
+   "mini": "mini/jose-03.jpg",
+   "nombre": "Sus hermanos lo echan en un pozo",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-04.jpg",
+   "mini": "mini/jose-04.jpg",
+   "nombre": "Vendido a unos mercaderes",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-05.jpg",
+   "mini": "mini/jose-05.jpg",
+   "nombre": "José sirve en casa de Potifar",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-06.jpg",
+   "mini": "mini/jose-06.jpg",
+   "nombre": "José en la cárcel explica sueños",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-07.jpg",
+   "mini": "mini/jose-07.jpg",
+   "nombre": "Los sueños del faraón",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-08.jpg",
+   "mini": "mini/jose-08.jpg",
+   "nombre": "José explica los sueños al faraón",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-09.jpg",
+   "mini": "mini/jose-09.jpg",
+   "nombre": "José, gobernador de Egipto",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-10.jpg",
+   "mini": "mini/jose-10.jpg",
+   "nombre": "Los hermanos vienen a comprar trigo",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-11.jpg",
+   "mini": "mini/jose-11.jpg",
+   "nombre": "José se da a conocer y perdona",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
+  },
+  {
+   "archivo": "jose-12.jpg",
+   "mini": "mini/jose-12.jpg",
+   "nombre": "Jacob abraza a José en Egipto",
+   "tipo": "historia",
+   "historias": [
+    "jose"
+   ]
   }
  ]
 }
