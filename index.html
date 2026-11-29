@@ -608,6 +608,7 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .rem-lista{list-style:none;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:6px}
 .rem-lista li{display:flex;align-items:center;gap:8px;background:var(--s-low);border-radius:10px;padding:6px 10px;text-align:left}
 .rem-lista li button{margin-left:auto;padding:.3em .7em;font-size:.85rem}
+.rem-lista li button+button{margin-left:4px}.rem-lista.pend li{background:#E0F2FE}
 .rem-info{display:flex;gap:6px;align-items:flex-start;text-align:left;font-size:.85rem}
 .host.fs-limpio .top,.host.fs-limpio .ctl{position:fixed;left:0;right:0;z-index:20;opacity:0;pointer-events:none;transition:opacity .25s}
 .host.fs-limpio .top{top:0}.host.fs-limpio .ctl{bottom:0;max-width:none;padding:0 24px 16px}
@@ -1098,6 +1099,7 @@ const I18N = { en: {}, me: {} };
   ['Letra más pequeña', 'Smaller text', 'Manja slova'], ['Letra más grande', 'Larger text', 'Veća slova'],
   ['Salir de pantalla completa', 'Exit full screen', 'Izađi iz cijelog ekrana'],
   ['El tiempo está en pausa', 'The timer is paused', 'Vrijeme je pauzirano'],
+  ['¿Desde otro computador? Abre la app, escribe el código de sala {c} y toca «¿Eres el profesor?». Luego permítelo en esta pantalla.', 'From another computer? Open the app, enter room code {c} and tap “Are you the teacher?”. Then allow it on this screen.', 'Sa drugog računara? Otvori aplikaciju, unesi kod sobe {c} i dodirni „Da li si nastavnik?“. Zatim to dozvoli na ovom ekranu.'],
   ['Volumen', 'Volume', 'Jačina zvuka'], ['Bajar volumen', 'Volume down', 'Smanji zvuk'], ['Subir volumen', 'Volume up', 'Pojačaj zvuk'], ['Moderador', 'Moderator', 'Moderator'],
   ['Dispositivo', 'Device', 'Uređaj'], ['Teléfono Android', 'Android phone', 'Android telefon'], ['Tablet Android', 'Android tablet', 'Android tablet'], ['Computador', 'Computer', 'Računar'],
   ['«{n}» quiere usar el control remoto', '“{n}” wants to use the remote control', '„{n}“ želi da koristi daljinski upravljač'], ['Permitir', 'Allow', 'Dozvoli'], ['Desconectar', 'Disconnect', 'Prekini vezu'],
@@ -2003,6 +2005,7 @@ function vistaInicio() {
           <div class="campo-cod">${ic('pin')}<input id="jcode" inputmode="numeric" maxlength="5" placeholder="Ej. 48291" autocomplete="off"></div>
           <button class="sec big" data-a="unirme">Entrar ${ic('arrow_forward')}</button>
           <div class="nota">${ic('bolt', 'fill')}<span>Sin descargas ni registros: responde directo desde el navegador.</span></div>
+          <button class="usar-pantalla" data-a="comoRemoto">${ic('settings_remote')} <span><b>¿Eres el profesor?</b><small>Escribe arriba el código de sala y usa este equipo como control remoto o vista moderador.</small></span></button>
           <button class="usar-pantalla" data-a="usarPantalla">${ic('cast')} <span><b>¿Este equipo es la pantalla?</b><small>Úsalo como pantalla y maneja el quiz desde el teléfono o tablet del profesor.</small></span></button>
         </section>
       </div>
@@ -2034,6 +2037,7 @@ function vistaInicio() {
     },
     tutorial: () => tour('inicio'),
     unirme: () => { const c = $('#jcode').value.trim(); if (c) location.search = '?join=' + encodeURIComponent(c); },
+    comoRemoto: () => { const c = $('#jcode').value.replace(/\D/g, ''); if (c.length !== 5) { aviso('Escribe arriba el código de sala (5 números) que aparece en la pantalla.'); $('#jcode').focus(); return; } location.search = '?remoto=' + c; },
   };
   avisoCookies(); autoTour('inicio');
 }
@@ -3758,7 +3762,8 @@ const leerConfiables = () => { try { return JSON.parse(localStorage.getItem('qui
 function recordarRemoto(dev) { if (!dev) return; try { const l = leerConfiables().filter(x => x !== dev); l.unshift(dev); localStorage.setItem('quiziglesia.remConfiables', JSON.stringify(l.slice(0, 10))); } catch (_) { } }
 function olvidarRemotos() { try { localStorage.removeItem('quiziglesia.remConfiables'); } catch (_) { } }
 function recibirRemoto(conn, d) {
-  if (d.k !== H.token) { conn.send({ t: 'rerror' }); return; }
+  const sinEnlace = !d.k; // entró solo con el código de sala (p. ej. desde otro computador): siempre necesita «Permitir» en la pantalla
+  if (!sinEnlace && d.k !== H.token) { conn.send({ t: 'rerror' }); return; }
   const pin = String(quiz.config.pinRemoto || '').trim();
   if (pin) {
     if (String(d.pin || '') !== pin) {
@@ -3769,7 +3774,7 @@ function recibirRemoto(conn, d) {
   }
   const dev = String(d.dev || '').slice(0, 40), nombre = String(d.nombre || tr('Dispositivo')).slice(0, 30);
   conn.dev = dev; conn.nombreDisp = nombre;
-  if (H.remOk.has(dev) || leerConfiables().includes(dev) || H.modal === 'remoto') return aceptarRemoto(conn);
+  if (H.remOk.has(dev) || leerConfiables().includes(dev) || (H.modal === 'remoto' && !sinEnlace)) return aceptarRemoto(conn);
   H.remPend[dev] = conn; conn.send({ t: 'respera' });
   conn.on('close', () => { if (H && H.remPend[dev] === conn) { delete H.remPend[dev]; renderHost(); } });
   SND.efecto('unir'); renderHost();
@@ -3794,7 +3799,9 @@ function modalRemoto() {
     <p class="muted">${tr('Escanea este código con <b>tu</b> celular para avanzar, pausar o saltar desde cualquier parte de la sala. No lo dejes a la vista de los jugadores.')}</p>
     <div class="qr">${qr}</div>
     <p class="muted">${H.remotos.size ? `<span class="badge cyan"><span class="dot"></span>${tr('Controles conectados: {n}', { n: H.remotos.size })}</span>` : tr('Ningún control conectado')}</p>
+    ${Object.keys(H.remPend).length ? `<ul class="rem-lista pend">${Object.entries(H.remPend).map(([dev, c]) => `<li>${ic('settings_remote')} ${tr('«{n}» quiere usar el control remoto', { n: esc(c.nombreDisp) })}<button class="pri" data-a="remSi" data-dev="${esc(dev)}">${tr('Permitir')}</button><button data-a="remNo" data-dev="${esc(dev)}">${ic('close')}</button></li>`).join('')}</ul>` : ''}
     ${H.remotos.size ? `<ul class="rem-lista">${[...H.remotos].map((c, k) => `<li>${ic('tablet_android')} ${esc(c.nombreDisp || tr('Dispositivo'))}<button data-a="remQuitar" data-k="${k}">${tr('Desconectar')}</button></li>`).join('')}</ul>` : ''}
+    <p class="muted rem-info">${ic('computer')} ${tr('¿Desde otro computador? Abre la app, escribe el código de sala {c} y toca «¿Eres el profesor?». Luego permítelo en esta pantalla.', { c: H.code })}</p>
     <p class="muted rem-info">${ic('lock')} ${tr('Este QR solo empareja mientras está abierto y se cierra solo al conectarse tu dispositivo. Otros dispositivos necesitarán tu permiso en esta pantalla.')}${String(quiz.config.pinRemoto || '').trim() ? ' ' + tr('Además pide el PIN.') : ''}</p>
     <div class="botones"><button data-a="nuevoEnlace" title="${tr('Desconecta todos los controles y olvida los dispositivos recordados')}">${ic('autorenew')} ${tr('Nuevo enlace')}</button><button class="pri" data-a="cerrarModal">${tr('Listo')}</button></div></div></div>`;
 }
