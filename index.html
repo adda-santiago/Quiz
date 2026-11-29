@@ -157,6 +157,13 @@ input[type=color]{padding:3px;height:44px;width:84px}
 .add-g button .ico{font-size:1.15rem;width:24px;text-align:center;flex:none}
 .add-g button b{font-weight:600;font-size:.92rem}
 .add-g button small{display:none}
+.hist-capa{max-width:920px}
+.hist-capa h4{margin:14px 2px 8px;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--on-s-var)}
+.hist-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.hist-card{display:flex;flex-direction:column;align-items:stretch;padding:0;overflow:hidden;text-align:left;background:var(--s-lowest)}
+.hist-card:hover{border-color:var(--c)}
+.hist-img{display:block;aspect-ratio:16/9;background-size:cover;background-position:center}
+.hist-tx{display:flex;flex-direction:column;gap:2px;padding:8px 10px}.hist-tx small{color:var(--on-s-var);font-weight:400}
 #tipTipo{position:fixed;z-index:40;width:280px;background:var(--c);color:#fff;border-radius:12px;padding:10px 14px;font-size:.88rem;line-height:1.4;box-shadow:0 10px 30px #0004;pointer-events:none;opacity:0;transform:translateX(-4px);transition:opacity .12s,transform .12s}
 #tipTipo.ver{opacity:1;transform:none}
 #tipTipo b{display:block;margin-bottom:4px;font-size:.95rem}
@@ -571,6 +578,13 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .rem-lista li{display:flex;align-items:center;gap:8px;background:var(--s-low);border-radius:10px;padding:6px 10px;text-align:left}
 .rem-lista li button{margin-left:auto;padding:.3em .7em;font-size:.85rem}
 .rem-info{display:flex;gap:6px;align-items:flex-start;text-align:left;font-size:.85rem}
+.host.fs-limpio .top,.host.fs-limpio .ctl{position:fixed;left:0;right:0;z-index:20;opacity:0;pointer-events:none;transition:opacity .25s}
+.host.fs-limpio .top{top:0}.host.fs-limpio .ctl{bottom:0;max-width:none;padding:0 24px 16px}
+.host.fs-limpio.ver-ctl .top,.host.fs-limpio.ver-ctl .ctl{opacity:1;pointer-events:auto}
+.host.fs-limpio .stage{padding:20px 24px}
+.host.fs-limpio.en-diapo{background:#000}
+.host.fs-limpio.en-diapo .stage{padding:0;max-width:none;margin:0;width:100%;border-radius:0;background:none;box-shadow:none}
+.host.fs-limpio.en-diapo .stage .lienzo{width:min(100vw,calc(100dvh * 16 / 9));border-radius:0;box-shadow:none}
 .pedir-fs{position:fixed;left:50%;top:86px;transform:translateX(-50%);z-index:35;display:flex;align-items:center;gap:8px;background:#180157e6;color:#fff;padding:.7em 1.2em;border-radius:999px;font-weight:600;box-shadow:0 8px 24px #0005;cursor:pointer;animation:anFundido .3s}
 .r-estado{margin:0}
 .r-prev{width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#180157;box-shadow:var(--sombra);position:relative}
@@ -886,7 +900,7 @@ const DESC_TIPOS = {
   muro: 'Un muro de mensajes o peticiones de oración. El presentador puede aprobarlos antes de mostrarlos.',
 };
 const GRUPOS_TIPOS = [
-  ['Diapositiva', ['diapositiva']],
+  ['Diapositiva', ['diapositiva']], // + botón «Diapositivas de una historia» (addHistoria)
   ['Preguntas clásicas', ['alternativas', 'vf', 'multiple', 'completar', 'numero']],
   ['Ordenar y relacionar', ['ordenar', 'versiculo', 'parejas', 'clasificar', 'linea', 'huecos']],
   ['Con imágenes y sonido', ['pin', 'revela', 'zoom', 'emoji', 'audio']],
@@ -1991,6 +2005,7 @@ function objActual() { return edSel === -1 ? quiz.config : quiz.items[edSel]; }
 
 function vistaEditor() {
   ponerIdioma('es');
+  if (quiz.config.historiaDiapos && quiz.config.historiaDiapos !== 'no') { GAL.tipo = 'historia'; GAL.id = quiz.config.historiaDiapos; }
   if (edSel >= quiz.items.length) edSel = quiz.items.length - 1;
   app.innerHTML = `<div class="editor vista-${edVista}" style="--c:${esc(quiz.config.color)}">
     <header class="bar"><button data-a="home" title="Inicio">${ic('arrow_back')}<span class="lbl">Inicio</span></button>
@@ -2043,7 +2058,10 @@ function vistaEditor() {
     nFmt: el => { const ed = $('#notasEd'); if (!ed) return; if (document.activeElement !== ed) ed.focus();
       document.execCommand('styleWithCSS', false, true); document.execCommand(el.dataset.c, false, el.dataset.v || null); guardarNotas(); },
     menuAdd: () => { menuAdd = !menuAdd; $('#tipTipo')?.classList.remove('ver'); renderLista(); if (menuAdd) $('#lista').scrollTop = 0; },
-    add: el => { menuAdd = false; $('#tipTipo')?.classList.remove('ver'); const i = edSel + 1; quiz.items.splice(i, 0, nuevoItem(el.dataset.t)); edSel = i; guardarLocal(); renderLista(); renderForm(); verVista('form'); },
+    addHistoria: () => { menuAdd = false; $('#tipTipo')?.classList.remove('ver'); renderLista(); elegirHistoria(true); },
+    add: el => { menuAdd = false; $('#tipTipo')?.classList.remove('ver');
+      if (el.dataset.t === 'diapositiva' && !quiz.config.historiaDiapos) { renderLista(); return elegirHistoria(false); }
+      agregarItem(el.dataset.t); },
     lista: () => verVista('lista'),
     prev: () => { if (edSel > -1) { edSel--; renderLista(); renderForm(); $('#form').scrollTop = 0; } },
     next: () => { if (edSel < quiz.items.length - 1) { edSel++; renderLista(); renderForm(); $('#form').scrollTop = 0; } },
@@ -2114,7 +2132,7 @@ function vistaEditor() {
 function mover(i, d) { const j = i + d; if (j < 0 || j >= quiz.items.length) return; [quiz.items[i], quiz.items[j]] = [quiz.items[j], quiz.items[i]]; edSel = j; guardarLocal(); renderLista(); renderForm(); }
 function renderLista() {
   $('#lista').innerHTML = `<div class="add${menuAdd ? ' abierto' : ''}"><button class="add-btn pri" data-a="menuAdd" aria-expanded="${menuAdd}">${ic('add_circle', 'fill')} Añadir pregunta ${ic(menuAdd ? 'expand_less' : 'expand_more')}</button>
-    ${menuAdd ? `<div class="add-menu"><p class="muted">Se agrega después de la seleccionada.<span class="solo-pc"> Deja el mouse sobre un tipo para ver de qué se trata.</span></p>${GRUPOS_TIPOS.map(([g, ks]) => `<div class="add-g"><h4>${g}</h4><div class="tipos">${ks.map(k => `<button data-a="add" data-t="${k}" data-desc="${esc(DESC_TIPOS[k])}"><span class="ico">${TIPOS[k].icono}</span><span><b>${TIPOS[k].nombre.replace(/ \(sin puntaje\)/, '')}</b><small>${esc(DESC_TIPOS[k])}</small></span></button>`).join('')}</div></div>`).join('')}</div>` : ''}</div>` +
+    ${menuAdd ? `<div class="add-menu"><p class="muted">Se agrega después de la seleccionada.<span class="solo-pc"> Deja el mouse sobre un tipo para ver de qué se trata.</span></p>${GRUPOS_TIPOS.map(([g, ks]) => `<div class="add-g"><h4>${g}</h4><div class="tipos">${ks.map(k => `<button data-a="add" data-t="${k}" data-desc="${esc(DESC_TIPOS[k])}"><span class="ico">${TIPOS[k].icono}</span><span><b>${TIPOS[k].nombre.replace(/ \(sin puntaje\)/, '')}</b><small>${esc(DESC_TIPOS[k])}</small></span></button>`).join('')}${ks.includes('diapositiva') ? `<button data-a="addHistoria" data-desc="${esc(DESC_HISTORIA)}"><span class="ico">📖</span><span><b>Diapositivas de una historia</b><small>${esc(DESC_HISTORIA)}</small></span></button>` : ''}</div></div>`).join('')}</div>` : ''}</div>` +
     `<div class="li ${edSel === -1 ? 'sel' : ''}" data-a="sel" data-i="-1">⚙️ <b>Configuración</b></div>` +
     quiz.items.map((it, i) => `<div class="li ${edSel === i ? 'sel' : ''}" data-a="sel" data-i="${i}"><span class="n">${i + 1}</span>${it.tipo === 'diapositiva' ? `<span class="mini" style="${esc(cssRelleno(it.fondo))}"></span>` : `<span>${TIPOS[it.tipo].icono}</span>`}<span class="tx">${esc(etiqueta(it))}</span>
       <span class="acts"><button data-a="up" data-i="${i}" title="Subir">↑</button><button data-a="down" data-i="${i}" title="Bajar">↓</button><button data-a="dup" data-i="${i}" title="Duplicar">⧉</button><button data-a="del" data-i="${i}" title="Eliminar">✕</button></span></div>`).join('') +
@@ -2204,6 +2222,46 @@ document.addEventListener('paste', e => {
   const h = e.clipboardData.getData('text/html'), t = e.clipboardData.getData('text/plain'); e.preventDefault();
   document.execCommand('insertHTML', false, h ? limpiarNotas(h) : esc(t).replace(/\n/g, '<br>'));
 });
+/* ----- Diapositivas de una historia bíblica (una por cada lámina de la galería) ----- */
+const DESC_HISTORIA = 'Agrega de una vez una diapositiva por cada lámina de una historia bíblica de la galería (por ejemplo, Noé y el arca), en orden. Después solo escribes el texto.';
+function laminasDe(id) { // las láminas propias de la historia (creacion-01…); si no hay, todas las imágenes asociadas
+  const propias = (FONDOS || []).filter(x => x.archivo.startsWith(id + '-'));
+  return propias.length ? propias : (FONDOS || []).filter(x => deHistoria(x, id));
+}
+function agregarItem(tipo) { const i = edSel + 1; quiz.items.splice(i, 0, nuevoItem(tipo)); edSel = i; guardarLocal(); renderLista(); renderForm(); verVista('form'); }
+function elegirHistoria(directo) {
+  cargarFondos().then(() => {
+    const hs = GALCAT.historias.map(h => ({ ...h, l: laminasDe(h.id) })).filter(h => h.l.length >= 3);
+    if (!hs.length) { if (!directo) agregarItem('diapositiva'); else aviso('Todavía no hay historias con láminas en la galería.'); return; }
+    const tarjeta = h => `<button class="hist-card" data-a="histSel" data-id="${esc(h.id)}"><span class="hist-img" style="background-image:url('${urlCss('fondos/' + (h.l[0].mini || h.l[0].archivo))}')"></span>
+      <span class="hist-tx"><b>${esc(h.nombre)}</b><small>${esc(h.ref || '')} · ${h.l.length} láminas</small></span></button>`;
+    const grupo = (t, n) => { const g = hs.filter(h => h.testamento === t); return g.length ? `<h4>${n}</h4><div class="hist-grid">${g.map(tarjeta).join('')}</div>` : ''; };
+    $('#capa')?.remove();
+    document.body.insertAdjacentHTML('beforeend', `<div class="capa" id="capa"><div class="card imp hist-capa">
+      <div class="imp-cab"><h2>📖 ${directo ? 'Diapositivas de una historia' : '¿Usar las láminas de una historia?'}</h2><button data-a="histCerrar" aria-label="Cerrar">${ic('close')}</button></div>
+      <p class="muted">${directo ? '' : 'Puedes agregar de una vez una diapositiva por cada lámina de una historia bíblica de la galería. '}Elige la historia: se agregan en orden después de la hoja seleccionada, cada una con su lámina de fondo y un título que puedes cambiar o borrar.</p>
+      ${grupo('AT', 'Antiguo Testamento')}${grupo('NT', 'Nuevo Testamento')}
+      ${directo ? '' : `<div class="botones"><button data-a="histNo">No, solo una diapositiva en blanco</button></div>`}</div></div>`);
+    Object.assign(GLOBAL, {
+      histCerrar: () => $('#capa')?.remove(),
+      histNo: () => { $('#capa')?.remove(); quiz.config.historiaDiapos = 'no'; agregarItem('diapositiva'); },
+      histSel: el => { $('#capa')?.remove(); agregarHistoria(el.dataset.id); },
+    });
+  });
+}
+function agregarHistoria(id) {
+  const h = GALCAT.historias.find(x => x.id === id), l = laminasDe(id); if (!h || !l.length) return;
+  const nuevas = l.map(x => {
+    const it = nuevoItem('diapositiva');
+    it.fondo = { ...fondoDef(), tipo: 'imagen', imagen: 'fondos/' + x.archivo, oscurecer: 0 };
+    it.els = [elTexto({ texto: x.nombre, x: 6, y: 80, w: 88, h: 13, fs: 40, fill: rellenoDef('color', '#180157B3'), rad: 18 })];
+    return it;
+  });
+  const i = edSel + 1; quiz.items.splice(i, 0, ...nuevas); edSel = i;
+  quiz.config.historiaDiapos = id; GAL.tipo = 'historia'; GAL.id = id; // la galería del fondo queda en esa historia
+  guardarLocal(); renderLista(); renderForm(); verVista('form');
+  aviso(`✅ Se agregaron ${nuevas.length} diapositivas de «${h.nombre}»`, 2500);
+}
 function renderFormCampos() {
   const form = $('#form'), it = objActual();
   form.classList.toggle('ancho-diapo', !!(it && it.tipo === 'diapositiva'));
@@ -3601,7 +3659,7 @@ function renderHost() {
   H.ultClave = clave;
   const fp = quiz.config.fondoPres, conFondo = fp && fp.tipo !== 'ninguno' && H.fase !== 'slide';
   const conVideo = H.fase === 'slide' && videosEn(it0);
-  const html = `<div class="host${conFondo ? ' con-fondo' : ''}${H.vista ? ' en-vista' : ''}" style="--c:${esc(quiz.config.color)};${conFondo ? esc(cssRelleno(fp)) : ''}">
+  const html = `<div class="host${conFondo ? ' con-fondo' : ''}${H.vista ? ' en-vista' : ''}${document.fullscreenElement && !H.vista ? ' fs-limpio' : ''}${H.fase === 'slide' ? ' en-diapo' : ''}" style="--c:${esc(quiz.config.color)};${conFondo ? esc(cssRelleno(fp)) : ''}">
     <header class="top"><div class="top-in"><div class="marca"><div class="logo">${ic('church', 'fill')}</div><div><b>${esc(quiz.config.titulo)}</b><small>${sub}</small></div></div>
       <div class="pills"><span class="badge cyan"><span class="dot"></span>${tr('Sala {c}', { c: H.code })}</span>
         <span class="badge ind">${ic('group')}<span id="nResp">${textoContador()}</span></span>
@@ -3734,6 +3792,12 @@ function alternarPantallaCompleta() {
   document.documentElement.requestFullscreen?.().then(() => { if (H) { H.pedirFs = false; renderHost(); } }).catch(() => { });
   if (ev === 'keydown') e.stopImmediatePropagation(); // esa tecla solo activa la pantalla completa (no avanza)
 }, true));
+/* En pantalla completa solo se ve la presentación: barras ocultas; al mover el mouse aparecen unos segundos. */
+document.addEventListener('mousemove', e => {
+  const h = document.querySelector('.host.fs-limpio'); if (!h) return;
+  h.classList.add('ver-ctl'); clearTimeout(h._t);
+  if (!e.target.closest('.top,.ctl')) h._t = setTimeout(() => h.classList.remove('ver-ctl'), 2500);
+});
 document.addEventListener('fullscreenchange', () => { if (H && !H.vista) { if (document.fullscreenElement) H.pedirFs = false; renderHost(); } });
 function modalQR() { // para los que llegan tarde
   let qr = '';
