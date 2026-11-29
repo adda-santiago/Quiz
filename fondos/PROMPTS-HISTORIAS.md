@@ -188,6 +188,8 @@ Outside the garden, a young man with brown skin and short dark curly hair workin
 
 ## 3. Caín y Abel (Génesis 4) · `cain-abel`
 
+✅ **Hecha**: las 8 láminas están en la galería (`cain-abel-01.jpg` … `cain-abel-08.jpg`).
+
 **Personajes**
 - Dios: solo luz dorada radiante.
 - Caín: el hermano mayor, agricultor; robusto, piel morena, cabello oscuro corto y rizado, barba corta, túnica café.
@@ -233,4 +235,82 @@ Cain, a sturdy young man with brown skin, short dark curly hair and a short dark
 **cain-abel-08 · Esperanza: nace Set (Génesis 4:25-26)**
 ```
 An older couple, a man with brown skin and short dark curly hair with a little grey and a woman with brown skin and long dark wavy hair, both wearing simple animal skin tunics, sitting outside their stone house holding a newborn baby wrapped in a soft blanket, seen from the side and a little far away, warm sunrise light around them, a family beginning again with hope and gratitude, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 4. Noé y el arca (Génesis 6–9) · `noe`
+
+**Personajes**
+- Dios: solo luz dorada radiante.
+- Noé: anciano amable, piel morena, barba y cabello blancos largos, túnica beige con faja café.
+- Su esposa: mujer mayor, piel morena, cabello gris con pañuelo azul.
+- Sus tres hijos (Sem, Cam y Jafet): jóvenes de piel morena con barba corta y túnicas verde, roja y azul.
+- El arca: gran casa flotante rectangular de madera, con techo, una puerta grande al costado y una ventana arriba (como la describe Génesis 6, no un barco).
+- Pedagogía: el diluvio se muestra sin personas ahogándose; el foco es la obediencia de Noé, el cuidado de Dios y la promesa.
+
+**noe-01 · Noé, un hombre fiel en un mundo malo (Génesis 6:5-9)**
+```
+Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash kneeling in prayer on a hill at sunset with warm golden light shining on him, while far below in the valley a dark busy city with grey smoke and gloomy colors shows a world that has turned away from God, the contrast between Noah's light and the dark city, peaceful and hopeful, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-02 · Dios le pide construir un arca (Génesis 6:13-22)**
+```
+Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash standing outside his simple stone house looking up at radiant golden light in the sky as God speaks to him, holding a long measuring rope and a wooden staff, piles of cut logs and tall cypress trees nearby, attentive and obedient mood, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-03 · Noé y sus hijos construyen el arca (Génesis 6:14-16)**
+```
+a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top under construction on dry land far from any sea, wooden scaffolding and ladders around it, Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash and their three grown sons, young men with brown skin and short dark beards wearing simple tunics in green, red and blue working together with hammers, saws and buckets of pitch, a few curious neighbors watching from far away and laughing, busy and joyful teamwork, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-04 · Los animales entran de dos en dos (Génesis 7:1-9)**
+```
+Pairs of animals walking calmly up a wide wooden ramp into the big side door of a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top, two lions, two elephants, two giraffes, two zebras, two sheep, two camels, two rabbits and pairs of birds flying in, Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash standing by the door welcoming them, dark clouds gathering on the horizon, wonder and order, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-05 · Dios cierra la puerta y empieza a llover (Génesis 7:10-16)**
+```
+a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top with its big side door now closed and glowing softly with warm golden light, the first heavy raindrops falling, dark grey clouds filling the sky, puddles forming on the ground, a feeling that God is protecting those inside, dramatic but calm, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-06 · El diluvio: el arca flota sobre las aguas (Génesis 7:17-24)**
+```
+a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top floating safely on a vast stormy sea under heavy rain, big waves and dark clouds, only the tops of a few mountains visible far away, a soft warm light glowing from the small window of the ark showing safety inside, powerful but not scary, no people in the water, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-07 · Dentro del arca: la familia cuida a los animales (Génesis 7:23)**
+```
+Cozy interior of the wooden ark lit by warm oil lamps, Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash, Noah's wife, an older woman with brown skin and grey hair under a soft blue headscarf and their three grown sons, young men with brown skin and short dark beards wearing simple tunics in green, red and blue feeding and caring for the animals in wooden stalls, sheep, a sleeping lion, an elephant, birds on wooden beams, hay on the floor, rain visible through a small window, warm, safe and peaceful, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-08 · Las aguas bajan y el arca se posa en los montes (Génesis 8:1-5)**
+```
+a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top resting on top of a high green mountain as the flood waters go down, calm water below, other mountain peaks appearing above the water, the clouds opening and soft sunlight breaking through, a gentle wind blowing, quiet and hopeful, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-09 · Noé suelta la paloma (Génesis 8:6-9)**
+```
+Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash leaning out of the small window near the top of a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top, gently releasing a white dove into a wide calm sky over the shining water, a black raven flying in the distance, mountain tops around, hopeful and expectant mood, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-10 · La paloma vuelve con una hoja de olivo (Génesis 8:10-12)**
+```
+A white dove flying back toward a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top with a fresh green olive leaf in its beak, Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash reaching out his hands from the small window with joy, golden evening light, the water lower and green hills appearing, joyful and full of hope, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-11 · Salen del arca (Génesis 8:15-19)**
+```
+The big side door of a huge rectangular wooden ark like a giant floating house with a roof, one big side door and a small window near the top open on the green mountain, pairs of animals happily running, hopping and flying out into the fresh new world, Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash, Noah's wife, an older woman with brown skin and grey hair under a soft blue headscarf and their three grown sons, young men with brown skin and short dark beards wearing simple tunics in green, red and blue walking down the ramp smiling, bright clear sky, puddles shining, new beginning and joy, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-12 · Noé da gracias a Dios (Génesis 8:20-22)**
+```
+Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash kneeling with his family beside a simple stone altar with smoke rising toward the sky, giving thanks to God, warm radiant golden light shining down on them, the ark resting in the background on the mountain, grateful and peaceful mood, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**noe-13 · El arcoíris: la promesa de Dios (Génesis 9:8-17)**
+```
+A big bright rainbow arching across the sky over green hills after the rain, Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash, Noah's wife, an older woman with brown skin and grey hair under a soft blue headscarf and their three grown sons, young men with brown skin and short dark beards wearing simple tunics in green, red and blue seen from behind looking up at it with wonder, animals grazing around them, the ark small in the distance on the mountain, golden light, joyful promise and hope, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```

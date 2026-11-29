@@ -784,6 +784,78 @@
    "historias": [
     "eden"
    ]
+  },
+  {
+   "archivo": "cain-abel-01.jpg",
+   "mini": "mini/cain-abel-01.jpg",
+   "nombre": "Caín, agricultor, y Abel, pastor",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
+  },
+  {
+   "archivo": "cain-abel-02.jpg",
+   "mini": "mini/cain-abel-02.jpg",
+   "nombre": "Las ofrendas de los dos hermanos",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
+  },
+  {
+   "archivo": "cain-abel-03.jpg",
+   "mini": "mini/cain-abel-03.jpg",
+   "nombre": "Dios acepta la ofrenda de Abel",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
+  },
+  {
+   "archivo": "cain-abel-04.jpg",
+   "mini": "mini/cain-abel-04.jpg",
+   "nombre": "Dios le advierte a Caín",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
+  },
+  {
+   "archivo": "cain-abel-05.jpg",
+   "mini": "mini/cain-abel-05.jpg",
+   "nombre": "Caín lleva a Abel al campo",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
+  },
+  {
+   "archivo": "cain-abel-06.jpg",
+   "mini": "mini/cain-abel-06.jpg",
+   "nombre": "«¿Dónde está tu hermano?»",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
+  },
+  {
+   "archivo": "cain-abel-07.jpg",
+   "mini": "mini/cain-abel-07.jpg",
+   "nombre": "Caín se va lejos, con la señal de Dios",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
+  },
+  {
+   "archivo": "cain-abel-08.jpg",
+   "mini": "mini/cain-abel-08.jpg",
+   "nombre": "Esperanza: nace Set",
+   "tipo": "historia",
+   "historias": [
+    "cain-abel"
+   ]
   }
  ]
 }
