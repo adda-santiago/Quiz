@@ -700,6 +700,11 @@ html.modo-vista .host .ctl,html.modo-vista .host .pills button{display:none}
 .par-img button{position:absolute;top:-8px;right:-8px;width:22px;height:22px;padding:0;border-radius:50%;font-size:.7rem}
 .pz img{display:block;max-height:13vh;max-width:100%;border-radius:10px;margin-bottom:4px}
 .pz{display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+/* con imágenes: filas compactas de igual altura que caben en la pantalla (imagen a la izquierda, nombre al lado) */
+.parejas.con-img .pz{flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;height:clamp(50px,calc((100dvh - 430px) / var(--n,4) - 10px),130px);padding:6px 14px;overflow:hidden}
+.parejas.con-img .pz img{height:100%;width:auto;aspect-ratio:16/9;object-fit:cover;max-height:none;max-width:55%;margin:0;flex:none}
+.parejas.con-img .pz span{overflow:hidden;text-overflow:ellipsis}
+.host.fs-limpio .parejas.con-img .pz{height:clamp(50px,calc((100dvh - 300px) / var(--n,4) - 10px),150px)}
 .jpar2{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px 44px;width:100%;max-width:520px;touch-action:none;user-select:none;-webkit-user-select:none}
 .jpar2 .col{display:flex;flex-direction:column;gap:10px;justify-content:center}
 .jlineas{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:2}
@@ -3943,8 +3948,9 @@ function hostPregunta(rev) {
       break;
     case 'parejas': {
       const p = paresValidos(it);
-      if (!rev) h += `<div class="parejas"><div>${p.map(x => `<div class="pz">${ladoPar(x.a, x.ai)}</div>`).join('')}</div><div>${H.shuf.map(k => `<div class="pz der">${ladoPar(p[k].b, p[k].bi)}</div>`).join('')}</div></div>`;
-      else h += `<div class="parejas sol">${p.map(x => `<div class="pz">${ladoPar(x.a, x.ai)}</div><div class="flecha">→</div><div class="pz der">${ladoPar(x.b, x.bi)}</div>`).join('')}</div>` + resumen('unieron todas bien');
+      const ci = p.some(x => x.ai || x.bi) ? ` con-img" style="--n:${p.length}` : '';
+      if (!rev) h += `<div class="parejas${ci}"><div>${p.map(x => `<div class="pz">${ladoPar(x.a, x.ai)}</div>`).join('')}</div><div>${H.shuf.map(k => `<div class="pz der">${ladoPar(p[k].b, p[k].bi)}</div>`).join('')}</div></div>`;
+      else h += `<div class="parejas sol${ci}">${p.map(x => `<div class="pz">${ladoPar(x.a, x.ai)}</div><div class="flecha">→</div><div class="pz der">${ladoPar(x.b, x.bi)}</div>`).join('')}</div>` + resumen('unieron todas bien');
       break;
     }
     case 'versiculo':
