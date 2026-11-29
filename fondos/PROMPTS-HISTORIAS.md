@@ -380,6 +380,8 @@ Small groups of families with donkeys and camels walking away from the unfinishe
 
 ## 6. Abraham y la promesa (Génesis 12–22) · `abraham`
 
+✅ **Hecha**: las 11 láminas están en la galería (`abraham-01.jpg` … `abraham-11.jpg`; la 08 también en «Isaac, Jacob y Esaú»).
+
 **Personajes**
 - Dios: solo luz dorada radiante. Los tres visitantes: viajeros de túnica blanca con un brillo suave.
 - Abraham (Abram): hombre mayor, piel morena, barba y cabello grises, túnica larga a rayas café y crema, turbante claro.
@@ -441,4 +443,73 @@ On top of the mountain beside a simple stone altar, Abraham, an older man with b
 **abraham-11 · Descendencia como las estrellas y la arena (Génesis 22:17-18)**
 ```
 Abraham, an older man with brown skin, a grey beard and grey hair, wearing a long striped brown and cream robe and a light cream headcloth, now very old, sitting with Sarah, an older woman with brown skin and long grey-streaked hair under a rose-colored headscarf, on a hill by the seashore at twilight, the endless sand of the beach below them and countless stars appearing in the sky above, many tents and campfires of a large family spreading across the land, the promise of a great people, peaceful and hopeful, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 7. Isaac, Jacob y Esaú (Génesis 25–33) · `isaac-jacob`
+
+**Personajes**
+- Dios: solo luz dorada radiante; el ángel que lucha con Jacob, una figura de luz dorada.
+- Isaac: ya adulto y mayor, barba y cabello blancos, túnica celeste (como el niño de la historia de Abraham).
+- Rebeca: cabello oscuro largo y pañuelo morado.
+- Esaú: cabello y barba rojizos, brazos velludos, túnica de cuero y arco de cazador.
+- Jacob: cabello oscuro ondulado, barba corta, túnica a rayas verde oliva y crema, cayado.
+- Raquel: joven pastora con pañuelo turquesa. Labán: mayor, barba gris, túnica roja oscura.
+- Pedagogía: se muestran las malas decisiones (el guiso, el engaño) sin burla, y la historia termina en el perdón entre hermanos.
+
+**isaac-jacob-01 · Nacen los gemelos Esaú y Jacob (Génesis 25:21-26)**
+```
+Inside a warm tent lit by oil lamps, Rebekah, a woman with brown skin and long dark hair under a purple headscarf, resting happily and holding two newborn twin babies, one with reddish hair and the other holding his brother's heel with his tiny hand, Isaac, an older man with brown skin, a white beard and white hair, wearing a light blue robe, kneeling beside them full of joy, tender family moment, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-02 · Esaú, el cazador, y Jacob, el tranquilo (Génesis 25:27-28)**
+```
+Split scene in one landscape: on one side Esau, a strong young man with reddish hair, a red beard and hairy arms, wearing a rough brown leather tunic and carrying a hunting bow, returning from the open fields with his bow, and on the other side Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, calmly cooking beside the family tents, Isaac, an older man with brown skin, a white beard and white hair, wearing a light blue robe, and Rebekah, a woman with brown skin and long dark hair under a purple headscarf, sitting at the tent entrance watching their two very different sons, warm afternoon light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-03 · Esaú vende su primogenitura por un guiso (Génesis 25:29-34)**
+```
+Beside the tents, Esau, a strong young man with reddish hair, a red beard and hairy arms, wearing a rough brown leather tunic and carrying a hunting bow, tired and hungry, eagerly reaching for a steaming bowl of red lentil stew and bread offered by Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff,, who holds out his hand to make a deal, a cooking pot over a small fire, a moment of a foolish choice, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-04 · Jacob engaña a su padre (Génesis 27:1-29)**
+```
+Inside a dim tent, Isaac, an older man with brown skin, a white beard and white hair, wearing a light blue robe, now very old and blind, sitting on cushions and touching the arms of Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff,, whose arms are covered with goat skins to seem hairy, a bowl of food on a tray, Rebekah, a woman with brown skin and long dark hair under a purple headscarf, watching nervously from behind a curtain, a quiet and uneasy moment of deception, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-05 · Jacob huye de casa (Génesis 27:41-45)**
+```
+Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, leaving home alone at night with a small bundle on his back, looking back sadly at the family tents under the moonlight, Rebekah, a woman with brown skin and long dark hair under a purple headscarf, waving goodbye at the tent door with tears, a long empty road ahead, lonely and uncertain mood, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-06 · El sueño de Jacob: la escalera al cielo (Génesis 28:10-17)**
+```
+Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, sleeping on the ground in a rocky desert at night with his head resting on a stone, above him a radiant stairway of golden light rising up into the starry sky with glowing angels going up and down, a brilliant warm light at the top where God speaks, wonder and promise, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-07 · Jacob conoce a Raquel junto al pozo (Génesis 29:9-12)**
+```
+At a stone well in the fields, Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, rolling the heavy stone off the mouth of the well, while Rachel, a young woman with brown skin and long dark hair under a teal headscarf, arrives leading a flock of sheep and smiles in surprise, other shepherds watching, bright midday light, a joyful first meeting, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-08 · Jacob trabaja muchos años para Labán (Génesis 29–31)**
+```
+Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff,, now a little older, caring for large flocks of sheep and goats on wide green hills through the seasons, Laban, an older man with a grey beard wearing a dark red robe, watching from a distance with crossed arms, tents of a growing family in the background, patient hard work, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-09 · Jacob vuelve a casa con su familia (Génesis 31–32)**
+```
+A long caravan of camels, donkeys, flocks of sheep, women and many children crossing a river at sunset, Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, leading them with his staff, Rachel, a young woman with brown skin and long dark hair under a teal headscarf, riding a camel beside him, the road home ahead, hopeful but a little nervous, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-10 · Jacob lucha con el ángel (Génesis 32:24-30)**
+```
+At dawn beside a rocky river, Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, wrestling with a mysterious glowing man made of soft golden light, both holding each other firmly, the first rays of sunrise breaking over the hills, strong and mysterious, not violent, Jacob asking for a blessing, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**isaac-jacob-11 · Esaú y Jacob se abrazan (Génesis 33:1-4)**
+```
+In an open field, Esau, a strong young man with reddish hair, a red beard and hairy arms, wearing a rough brown leather tunic and carrying a hunting bow, now older, running and embracing Jacob, a young man with brown skin, dark wavy hair and a short dark beard, wearing an olive and cream striped robe and carrying a wooden shepherd's staff, with a big hug, both brothers crying with joy, Jacob's family and flocks watching behind, Esau's men in the distance, warm golden light, forgiveness and reconciliation, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```

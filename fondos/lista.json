@@ -1045,6 +1045,106 @@
    "historias": [
     "babel"
    ]
+  },
+  {
+   "archivo": "abraham-01.jpg",
+   "mini": "mini/abraham-01.jpg",
+   "nombre": "Dios llama a Abram",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-02.jpg",
+   "mini": "mini/abraham-02.jpg",
+   "nombre": "Parten hacia Canaán",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-03.jpg",
+   "mini": "mini/abraham-03.jpg",
+   "nombre": "Un altar en Canaán",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-04.jpg",
+   "mini": "mini/abraham-04.jpg",
+   "nombre": "Abram y Lot se separan",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-05.jpg",
+   "mini": "mini/abraham-05.jpg",
+   "nombre": "«Mira las estrellas»",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-06.jpg",
+   "mini": "mini/abraham-06.jpg",
+   "nombre": "Los tres visitantes",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-07.jpg",
+   "mini": "mini/abraham-07.jpg",
+   "nombre": "Sara se ríe",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-08.jpg",
+   "mini": "mini/abraham-08.jpg",
+   "nombre": "Nace Isaac",
+   "tipo": "historia",
+   "historias": [
+    "abraham",
+    "isaac-jacob"
+   ]
+  },
+  {
+   "archivo": "abraham-09.jpg",
+   "mini": "mini/abraham-09.jpg",
+   "nombre": "Abraham e Isaac suben al monte",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-10.jpg",
+   "mini": "mini/abraham-10.jpg",
+   "nombre": "Dios provee un carnero",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
+  },
+  {
+   "archivo": "abraham-11.jpg",
+   "mini": "mini/abraham-11.jpg",
+   "nombre": "Como las estrellas y la arena",
+   "tipo": "historia",
+   "historias": [
+    "abraham"
+   ]
   }
  ]
 }
