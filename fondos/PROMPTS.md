@@ -58,7 +58,7 @@ Para agregar una historia o categoría nueva, se suma al catálogo (`historias` 
 | `creacion` | La creación | Génesis 1–2 | 17 |
 | `eden` | Adán y Eva en el Edén | Génesis 2–3 | 14 |
 | `cain-abel` | Caín y Abel | Génesis 4 | 8 |
-| `noe` | Noé y el arca | Génesis 6–9 | 1 |
+| `noe` | Noé y el arca | Génesis 6–9 | 14 |
 | `babel` | La torre de Babel | Génesis 11 | — |
 | `abraham` | Abraham y la promesa | Génesis 12–22 | 1 |
 | `isaac-jacob` | Isaac, Jacob y Esaú | Génesis 25–33 | — |

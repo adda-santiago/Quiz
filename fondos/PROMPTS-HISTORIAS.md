@@ -242,6 +242,13 @@ An older couple, a man with brown skin and short dark curly hair with a little g
 
 ## 4. Noé y el arca (Génesis 6–9) · `noe`
 
+✅ **Hecha**: las 13 láminas están en la galería (`noe-01.jpg` … `noe-13.jpg`).
+
+> Opcional: en la noe-12 Flow agregó niños; en el arca iban solo 8 personas (1 Pedro 3:20). Prompt corregido:
+> ```
+> Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash, kneeling beside a simple stone altar with smoke rising toward the sky, together with only seven other adults: his wife, an older woman with grey hair under a soft blue headscarf, his three grown sons with short dark beards in green, red and blue tunics, and their three young wives in simple dresses, no children, giving thanks to God, warm radiant golden light shining down on them, the ark resting in the background on the mountain, grateful and peaceful mood, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+> ```
+
 **Personajes**
 - Dios: solo luz dorada radiante.
 - Noé: anciano amable, piel morena, barba y cabello blancos largos, túnica beige con faja café.
@@ -313,4 +320,55 @@ Noah, a kind old man with brown skin, a long white beard and white hair, wearing
 **noe-13 · El arcoíris: la promesa de Dios (Génesis 9:8-17)**
 ```
 A big bright rainbow arching across the sky over green hills after the rain, Noah, a kind old man with brown skin, a long white beard and white hair, wearing a beige wool robe with a brown sash, Noah's wife, an older woman with brown skin and grey hair under a soft blue headscarf, and their three grown sons, young men with brown skin and short dark beards wearing simple tunics in green, red and blue, seen from behind looking up at it with wonder, animals grazing around them, the ark small in the distance on the mountain, golden light, joyful promise and hope, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 5. La torre de Babel (Génesis 11:1-9) · `babel`
+
+**Personajes y lugar**
+- Dios: solo luz dorada radiante.
+- La gente: familias y obreros del mundo antiguo con túnicas sencillas de colores; un líder orgulloso con túnica morada (la Biblia no da su nombre).
+- La torre: gran torre escalonada de ladrillos de barro, como un zigurat antiguo, con rampas alrededor.
+- Pedagogía: el orgullo humano frente a Dios; la confusión de idiomas se muestra con gestos (sin globos de texto), en tono amable para niños.
+
+**babel-01 · Todos hablaban el mismo idioma (Génesis 11:1-2)**
+```
+A long caravan of families from the ancient world traveling together with donkeys, camels, carts and tents across a wide flat river plain, people of every age walking side by side and talking happily as one people, the Euphrates river shining nearby, warm morning light, unity and a new beginning, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**babel-02 · Hacen ladrillos para construir (Génesis 11:3)**
+```
+Ancient workers in simple colorful tunics making bricks on a flat plain beside a river, shaping wet clay in wooden molds, rows of square mud bricks drying in the sun, round clay ovens baking bricks with orange glow, buckets of dark tar, busy and organized work, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**babel-03 · «Hagamos una torre que llegue al cielo» (Génesis 11:4)**
+```
+A proud leader in a rich purple robe standing on a platform and pointing up toward the sky, a crowd of builders cheering around him, behind them the base of a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with ramps and stairs winding around it starting to rise in the middle of a new brick city, a feeling of pride and ambition, golden afternoon light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**babel-04 · La torre crece y crece (Génesis 11:4)**
+```
+a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with ramps and stairs winding around it rising very high toward the clouds, hundreds of tiny workers carrying bricks up the ramps, wooden cranes and ropes, the brick city spreading around its base, dramatic sky, impressive but showing human pride, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**babel-05 · Dios mira la ciudad y la torre (Génesis 11:5-6)**
+```
+A soft beam of radiant golden light coming down from the sky over the city and a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with ramps and stairs winding around it, the people below small and busy, not noticing the light, quiet and solemn moment showing that God sees everything, high wide view, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**babel-06 · Dios confunde los idiomas (Génesis 11:7)**
+```
+Builders on the ramps of a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with ramps and stairs winding around it looking at each other confused, raising their hands, shrugging and pointing in different directions because they can no longer understand one another, a man holding a brick not knowing where to put it, tools dropped, funny and surprising mood for children, no speech bubbles, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**babel-07 · Dejan de construir la torre (Génesis 11:8)**
+```
+a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with ramps and stairs winding around it left unfinished and empty, ropes hanging, ladders abandoned, piles of bricks and dropped tools, a few birds resting on the top, quiet evening light, the busy city now silent, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**babel-08 · Se dispersan por toda la tierra (Génesis 11:8-9)**
+```
+Small groups of families with donkeys and camels walking away from the unfinished a gigantic stepped tower made of baked mud bricks, like an ancient ziggurat with ramps and stairs winding around it in many different directions, toward mountains, toward the sea, toward forests and deserts far away, seen from high above like a map of the world being filled, hopeful new journeys, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```
