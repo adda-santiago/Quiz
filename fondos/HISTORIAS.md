@@ -26,23 +26,23 @@ Cada historia es un grupo de láminas `<id>-01.jpg`, `<id>-02.jpg`… en la carp
 | 10 | La zarza ardiente | Éxodo 3–4 | ✅ Hecha | 10 | `zarza` |
 | 11 | Las plagas de Egipto | Éxodo 7–12 | ✅ Hecha | 14 | `plagas` |
 | 12 | El cruce del mar Rojo | Éxodo 14 | ✅ Hecha | 9 (+1 fondo) | `mar-rojo` |
-| 13 | El maná en el desierto | Éxodo 16 | ⏳ Pendiente | — | `mana` |
-| 14 | Los Diez Mandamientos | Éxodo 19–20 | ⏳ Pendiente | — (+1 fondo) | `diez-mandamientos` |
-| 15 | Josué y los muros de Jericó | Josué 6 | ⏳ Pendiente | — | `jerico` |
-| 16 | Gedeón | Jueces 6–7 | ⏳ Pendiente | — | `gedeon` |
-| 17 | Sansón | Jueces 13–16 | ⏳ Pendiente | — | `sanson` |
-| 18 | Rut y Noemí | Rut 1–4 | ⏳ Pendiente | — | `rut` |
-| 19 | El niño Samuel | 1 Samuel 3 | ⏳ Pendiente | — | `samuel` |
-| 20 | David y Goliat | 1 Samuel 17 | ⏳ Pendiente | — | `david-goliat` |
-| 21 | David, pastor y rey | 1 Samuel 16; 2 Samuel | ⏳ Pendiente | — (+1 fondo) | `david-rey` |
-| 22 | Salomón y el templo | 1 Reyes 3–8 | ⏳ Pendiente | — | `salomon` |
-| 23 | Elías en el monte Carmelo | 1 Reyes 18 | ⏳ Pendiente | — | `elias` |
-| 24 | Naamán y Eliseo | 2 Reyes 5 | ⏳ Pendiente | — | `naaman` |
-| 25 | La reina Ester | Ester 1–10 | ⏳ Pendiente | — | `ester` |
-| 26 | Nehemías reconstruye el muro | Nehemías 1–6 | ⏳ Pendiente | — | `nehemias` |
-| 27 | El horno de fuego | Daniel 3 | ⏳ Pendiente | — | `horno-fuego` |
-| 28 | Daniel en el foso de los leones | Daniel 6 | ⏳ Pendiente | — | `daniel-leones` |
-| 29 | Jonás y el gran pez | Jonás 1–4 | ⏳ Pendiente | — | `jonas` |
+| 13 | El maná en el desierto | Éxodo 16 | 📝 Prompts listos | (8 por hacer) | `mana` |
+| 14 | Los Diez Mandamientos | Éxodo 19–20 | 📝 Prompts listos | (9 por hacer) (+1 fondo) | `diez-mandamientos` |
+| 15 | Josué y los muros de Jericó | Josué 6 | 📝 Prompts listos | (8 por hacer) | `jerico` |
+| 16 | Gedeón | Jueces 6–7 | 📝 Prompts listos | (8 por hacer) | `gedeon` |
+| 17 | Sansón | Jueces 13–16 | 📝 Prompts listos | (8 por hacer) | `sanson` |
+| 18 | Rut y Noemí | Rut 1–4 | 📝 Prompts listos | (9 por hacer) | `rut` |
+| 19 | El niño Samuel | 1 Samuel 3 | 📝 Prompts listos | (9 por hacer) | `samuel` |
+| 20 | David y Goliat | 1 Samuel 17 | 📝 Prompts listos | (9 por hacer) | `david-goliat` |
+| 21 | David, pastor y rey | 1 Samuel 16; 2 Samuel | 📝 Prompts listos | (8 por hacer) (+1 fondo) | `david-rey` |
+| 22 | Salomón y el templo | 1 Reyes 3–8 | 📝 Prompts listos | (8 por hacer) | `salomon` |
+| 23 | Elías en el monte Carmelo | 1 Reyes 18 | 📝 Prompts listos | (9 por hacer) | `elias` |
+| 24 | Naamán y Eliseo | 2 Reyes 5 | 📝 Prompts listos | (8 por hacer) | `naaman` |
+| 25 | La reina Ester | Ester 1–10 | 📝 Prompts listos | (9 por hacer) | `ester` |
+| 26 | Nehemías reconstruye el muro | Nehemías 1–6 | 📝 Prompts listos | (7 por hacer) | `nehemias` |
+| 27 | El horno de fuego | Daniel 3 | 📝 Prompts listos | (8 por hacer) | `horno-fuego` |
+| 28 | Daniel en el foso de los leones | Daniel 6 | 📝 Prompts listos | (9 por hacer) | `daniel-leones` |
+| 29 | Jonás y el gran pez | Jonás 1–4 | 📝 Prompts listos | (10 por hacer) | `jonas` |
 
 ## Nuevo Testamento
 
