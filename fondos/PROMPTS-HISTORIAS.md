@@ -590,3 +590,71 @@ Joseph as an adult Egyptian governor, a young man with brown skin, curly dark ha
 ```
 In the green land of Goshen in Egypt, Jacob, an old man with brown skin, a grey beard and grey wavy hair, wearing an olive and cream striped robe and leaning on a wooden staff, arriving with the family caravan and embracing Joseph as an adult Egyptian governor, a young man with brown skin, curly dark hair and no beard, wearing a white linen Egyptian robe, a wide golden collar necklace and a gold ring, who runs to him with tears of joy, carts and flocks behind them, the whole family smiling, golden sunset light, a happy ending showing God's plan, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```
+
+
+---
+
+## 9. Moisés en el río (Éxodo 1–2) · `moises-bebe`
+
+**Personajes**
+- Dios: solo luz dorada radiante.
+- Jocabed: madre hebrea, piel morena, pañuelo ocre y vestido café.
+- Miriam: niña de unos 10 años, trenzas oscuras y vestido verde claro.
+- Moisés bebé: envuelto en tela blanca. De niño y joven en el palacio: túnica de lino blanco con faja azul. Ya en Madián: túnica café de pastor y cayado.
+- La princesa de Egipto: amable, cabello negro liso a los hombros, diadema de oro, vestido de lino blanco.
+- Pedagogía: la orden del faraón contra los bebés no se muestra; el foco es la valentía de Jocabed y Miriam y el cuidado de Dios. La muerte del egipcio (Éxodo 2:12) no se ilustra: solo se muestra la huida.
+
+**moises-bebe-01 · Los israelitas trabajan como esclavos en Egipto (Éxodo 1:8-14)**
+```
+Many Hebrew men and women in simple worn clothes working hard under the hot sun in Egypt, making mud bricks and carrying heavy loads to build a great city with pyramids and tall Egyptian buildings in the distance, Egyptian overseers watching, tired faces but a soft golden light from the sky showing that God sees them, serious but not violent, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-02 · Jocabed esconde a su bebé (Éxodo 1:22–2:2)**
+```
+Inside a humble Hebrew mud brick house at night lit by a small oil lamp, Jochebed, a Hebrew mother with brown skin and dark hair under an ochre headscarf, wearing a simple brown dress, tenderly holding baby Moses wrapped in a soft white cloth close to her heart, Miriam, a Hebrew girl of about ten with brown skin and long dark braided hair, wearing a light green dress, beside her watching the door, a quiet and brave moment of a mother protecting her baby, warm and loving, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-03 · Jocabed prepara una canasta (Éxodo 2:3)**
+```
+Jochebed, a Hebrew mother with brown skin and dark hair under an ochre headscarf, wearing a simple brown dress, sitting on the floor weaving a basket of papyrus reeds and coating it with dark tar, baby Moses wrapped in a soft white cloth sleeping on a blanket beside her, Miriam, a Hebrew girl of about ten with brown skin and long dark braided hair, wearing a light green dress, handing her more reeds, daylight through a small window, hopeful and full of faith, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-04 · La canasta entre los juncos del Nilo (Éxodo 2:3-4)**
+```
+A small woven basket with baby Moses wrapped in a soft white cloth floating gently among tall green papyrus reeds at the edge of the Nile river, ducks and lotus flowers around, Miriam, a Hebrew girl of about ten with brown skin and long dark braided hair, wearing a light green dress, hiding behind the reeds a little farther away watching carefully, calm water shining in the morning light, God's protection, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-05 · La princesa encuentra al bebé (Éxodo 2:5-6)**
+```
+At the bank of the Nile, the princess of Egypt, a kind young woman with black straight hair cut at the shoulders, a golden headband and a white linen dress with golden jewelry, kneeling at the water's edge and gently opening the basket to find baby Moses wrapped in a soft white cloth crying, her servant girls standing behind her with surprise, palm trees and an Egyptian palace in the distance, tender and compassionate moment, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-06 · Miriam ofrece buscar una nodriza (Éxodo 2:7-8)**
+```
+Miriam, a Hebrew girl of about ten with brown skin and long dark braided hair, wearing a light green dress, stepping out of the reeds and bravely talking to the princess of Egypt, a kind young woman with black straight hair cut at the shoulders, a golden headband and a white linen dress with golden jewelry,, who is holding baby Moses wrapped in a soft white cloth in her arms, the servant girls listening, the Nile and palm trees around, courageous and hopeful moment, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-07 · Jocabed cuida a su propio hijo (Éxodo 2:9)**
+```
+Jochebed, a Hebrew mother with brown skin and dark hair under an ochre headscarf, wearing a simple brown dress, smiling with tears of joy while holding and feeding baby Moses wrapped in a soft white cloth at home, Miriam, a Hebrew girl of about ten with brown skin and long dark braided hair, wearing a light green dress, hugging her mother happily, a small bag of coins from the princess on the table, warm golden light filling the humble house, gratitude and God's care, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-08 · Moisés crece en el palacio (Éxodo 2:10)**
+```
+Inside a grand Egyptian palace with tall painted columns, the princess of Egypt, a kind young woman with black straight hair cut at the shoulders, a golden headband and a white linen dress with golden jewelry, proudly presenting a young boy Moses of about ten, with brown skin and short dark hair, wearing a small white linen tunic, Egyptian teachers with scrolls and nobles watching, rich colors and golden light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-09 · Moisés ve el sufrimiento de su pueblo (Éxodo 2:11)**
+```
+Moses as a young man raised in the palace, with brown skin, short dark hair and a short dark beard, wearing a white Egyptian linen robe with a blue sash, standing on a high terrace of the palace looking down with sadness and compassion at the Hebrew slaves working hard making bricks below, a feeling that he remembers who his people are, golden afternoon light, thoughtful and serious, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-10 · Moisés huye al desierto (Éxodo 2:15)**
+```
+Moses as a young man raised in the palace, with brown skin, short dark hair and a short dark beard, wearing a white Egyptian linen robe with a blue sash, walking alone across a wide hot desert away from Egypt, looking back at the distant city and pyramids, carrying a small bundle, long shadows at sunset, lonely but not hopeless, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**moises-bebe-11 · Moisés ayuda en el pozo de Madián (Éxodo 2:16-21)**
+```
+Moses, a young man with brown skin, short dark hair and a short dark beard, now wearing a simple brown shepherd's robe and holding a wooden staff, kindly helping seven young shepherdesses draw water from a stone well for their thirsty sheep in the land of Midian, rocky hills and a few tents around, the girls smiling with gratitude, a new home and a new beginning, warm light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
