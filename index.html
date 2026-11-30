@@ -1255,7 +1255,7 @@ const lienzoHTML = (it, ed) => `<div class="lienzo${ed ? ' ed-lz' : ''}"${ed ? '
 const textoDiapo = it => { const ts = (it.els || []).filter(e => e.t === 'texto' && String(e.texto).trim()), t = ts.find(e => /\p{L}/u.test(e.texto)) || ts[0]; return t ? String(t.texto).split('\n')[0] : ''; };
 
 /* ----- Galería de fondos (carpeta fondos/ del repositorio) ----- */
-/* lista.json: { categoriasFondo, historias (catálogo AT/NT), imagenes: [{ archivo, mini, nombre, tipo: 'fondo'|'historia', categoria?, historias? }] }
+/* lista.json: { categoriasFondo, historias (catálogo AT/NT), imagenes: [{ archivo, mini, nombre, tipo: 'fondo'|'historia', categoria?, historias?, v? }] }
    (también acepta el formato antiguo: un arreglo de imágenes sin clasificar). */
 let FONDOS = null, GALCAT = { categoriasFondo: [], historias: [] };
 const GAL = { tipo: 'todos', id: '' }; // filtro de la galería (se recuerda mientras la página está abierta)
@@ -1268,6 +1268,8 @@ function cargarFondos() {
   }).catch(() => (FONDOS = []));
 }
 const deHistoria = (x, id) => (x.historias || []).includes(id);
+// v (opcional en lista.json): sube al reemplazar una imagen, para que el navegador no muestre la copia antigua
+const rutaFondo = (x, mini) => 'fondos/' + (mini ? (x.mini || x.archivo) : x.archivo) + (x.v ? '?v=' + x.v : '');
 function galeriaHTML(accion, actual) { // filtros (todas / fondos / historias) + miniaturas; accion = data-a de cada miniatura
   return `<div class="gal-wrap" data-acc="${esc(accion)}" data-actual="${esc(actual || '')}">${galeriaInterior(accion, actual)}</div>`;
 }
@@ -1289,8 +1291,8 @@ function galeriaInterior(accion, actual) {
   }
   const chip = (t, n) => `<button class="${GAL.tipo === t ? 'on' : ''}" data-a="galTipo" data-v="${t}">${n}</button>`;
   return `<div class="gal-filtro"><div class="seg">${chip('todos', `Todas (${FONDOS.length})`)}${nF ? chip('fondo', `Fondos (${nF})`) : ''}${nH ? chip('historia', `Historias (${nH})`) : ''}</div>${sel}</div>
-    <div class="gal-grid">${lista.map(x => { const src = 'fondos/' + x.archivo;
-      return `<button class="gal ${actual === src ? 'on' : ''}" title="${esc(x.nombre || x.archivo)}" data-a="${esc(accion)}" data-src="${esc(src)}" style="background-image:url('${urlCss('fondos/' + (x.mini || x.archivo))}')"><span>${esc(x.nombre || '')}</span></button>`; }).join('') || '<p class="hint">No hay imágenes en este grupo todavía.</p>'}</div>`;
+    <div class="gal-grid">${lista.map(x => { const src = rutaFondo(x);
+      return `<button class="gal ${actual === src ? 'on' : ''}" title="${esc(x.nombre || x.archivo)}" data-a="${esc(accion)}" data-src="${esc(src)}" style="background-image:url('${urlCss(rutaFondo(x, true))}')"><span>${esc(x.nombre || '')}</span></button>`; }).join('') || '<p class="hint">No hay imágenes en este grupo todavía.</p>'}</div>`;
 }
 function refrescarGalerias() { document.querySelectorAll('.gal-wrap').forEach(w => w.innerHTML = galeriaInterior(w.dataset.acc, w.dataset.actual)); }
 document.addEventListener('change', e => { if (e.target.matches('select.gal-sel')) { GAL.id = e.target.value; refrescarGalerias(); } });
@@ -2295,7 +2297,7 @@ function elegirHistoria(directo) {
   cargarFondos().then(() => {
     const hs = GALCAT.historias.map(h => ({ ...h, l: laminasDe(h.id) })).filter(h => h.l.length >= 3);
     if (!hs.length) { if (!directo) agregarItem('diapositiva'); else aviso('Todavía no hay historias con láminas en la galería.'); return; }
-    const tarjeta = h => `<button class="hist-card" data-a="histSel" data-id="${esc(h.id)}"><span class="hist-img" style="background-image:url('${urlCss('fondos/' + (h.l[0].mini || h.l[0].archivo))}')"></span>
+    const tarjeta = h => `<button class="hist-card" data-a="histSel" data-id="${esc(h.id)}"><span class="hist-img" style="background-image:url('${urlCss(rutaFondo(h.l[0], true))}')"></span>
       <span class="hist-tx"><b>${esc(h.nombre)}</b><small>${esc(h.ref || '')} · ${h.l.length} láminas</small></span></button>`;
     const grupo = (t, n) => { const g = hs.filter(h => h.testamento === t); return g.length ? `<h4>${n}</h4><div class="hist-grid">${g.map(tarjeta).join('')}</div>` : ''; };
     $('#capa')?.remove();
@@ -2315,7 +2317,7 @@ function agregarHistoria(id) {
   const h = GALCAT.historias.find(x => x.id === id), l = laminasDe(id); if (!h || !l.length) return;
   const nuevas = l.map(x => {
     const it = nuevoItem('diapositiva');
-    it.fondo = { ...fondoDef(), tipo: 'imagen', imagen: 'fondos/' + x.archivo, oscurecer: 0 };
+    it.fondo = { ...fondoDef(), tipo: 'imagen', imagen: rutaFondo(x), oscurecer: 0 };
     it.els = [elTexto({ texto: x.nombre, x: 6, y: 80, w: 88, h: 13, fs: 40, fill: rellenoDef('color', '#180157B3'), rad: 18 })];
     return it;
   });
