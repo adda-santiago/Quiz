@@ -731,6 +731,8 @@ Moses, now an older shepherd with brown skin, a long dark beard streaked with gr
 
 ## 11. Las plagas de Egipto (Éxodo 5–12) · `plagas`
 
+✅ **Hecha**: las 14 láminas están en la galería (`plagas-01.jpg` … `plagas-14.jpg`).
+
 **Personajes**
 - Dios: solo luz dorada (en estas láminas se ve en la luz que protege a los israelitas).
 - Moisés y Aarón: los mismos de «La zarza ardiente».
@@ -806,4 +808,61 @@ At night in Pharaoh's palace lit by a few oil lamps, Pharaoh, a proud stern king
 **plagas-14 · El pueblo sale libre de Egipto (Éxodo 12:31-41)**
 ```
 A great joyful crowd of Hebrew families, men, women, children and elders with donkeys, sheep, carts and bundles walking out of Egypt at dawn, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, leading the way with the staff raised, Egyptian city and pyramids behind them, children smiling and waving, golden sunrise light ahead, freedom and celebration, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 12. El cruce del mar Rojo (Éxodo 13–15) · `mar-rojo`
+
+**Personajes**
+- Dios: la columna de nube (blanca con luz dorada) de día y la columna de fuego dorado de noche; nunca una figura.
+- Moisés, Aarón y el faraón: los mismos de «Las plagas de Egipto».
+- Miriam: la misma niña de «Moisés en el río», ahora mayor: trenzas largas canosas, vestido verde claro y chal crema.
+- Pedagogía: el faraón persigue con carros pero sin escenas de batalla; cuando las aguas vuelven no se ve a nadie dentro del mar.
+- Ya existe un fondo de esta historia (`fondo-04.jpg`, «El mar Rojo abierto»).
+
+**mar-rojo-01 · La columna de nube guía de día (Éxodo 13:21)**
+```
+A long line of Hebrew families with donkeys, sheep and carts walking through the desert by day, following a tall glowing pillar of white cloud shining with soft golden light that represents the presence of God that moves ahead of them, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, at the front with his staff, children pointing up with wonder, warm sunlight, peaceful and guided, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-02 · La columna de fuego alumbra de noche (Éxodo 13:21-22)**
+```
+The Hebrew camp at night in the desert with many tents and small campfires, a tall glowing pillar of golden fire in the night sky that represents the presence of God standing over the camp and lighting everything with warm protective light, families looking up safely, children sleeping peacefully, starry indigo sky, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-03 · El faraón sale a perseguirlos (Éxodo 14:5-9)**
+```
+Pharaoh, a proud stern king of Egypt with brown skin, wearing a blue and gold striped royal headdress, a wide golden collar and a white linen robe, standing in a golden war chariot pulled by horses, leading a long line of Egyptian chariots racing across the desert, clouds of dust rising, determined angry expression, dramatic but not violent, no weapons pointed at anyone, child-friendly, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-04 · El pueblo tiene miedo junto al mar (Éxodo 14:10-14)**
+```
+The Hebrew people gathered on the shore of the wide Red Sea, looking back with worried faces at a cloud of dust from Egyptian chariots far away on the horizon, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, standing on a rock with his staff raised calmly and encouraging them not to be afraid, Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, beside him, mothers hugging their children, the sea stretching wide before them, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-05 · La nube se pone entre ellos (Éxodo 14:19-20)**
+```
+At dusk by the sea, a tall glowing pillar of white cloud shining with soft golden light that represents the presence of God moving to stand between the Hebrew camp and the Egyptian army, one side of the cloud glowing with golden light over the calm Hebrew families, the other side dark and shadowy toward the distant Egyptian chariots that cannot come closer, God's protection, majestic, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-06 · Moisés extiende la vara y el mar se abre (Éxodo 14:21)**
+```
+Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, standing on the shore with his staff stretched out over the Red Sea at night, a powerful east wind blowing, the sea beginning to split in two with huge walls of water rising on each side, golden light shining from above, the Hebrew people watching in awe behind him, miraculous and powerful, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-07 · El pueblo cruza por tierra seca (Éxodo 14:22)**
+```
+The Hebrew people, families with children, elders, donkeys and sheep, walking joyfully on a dry path through the middle of the Red Sea, two tall shining walls of turquoise water on each side with fish visible inside the water, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, leading the way, children smiling and touching the water wall, golden dawn light at the end of the path, wonder and joy, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-08 · Las aguas vuelven a su lugar (Éxodo 14:26-29)**
+```
+Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, standing safely on the far shore with the Hebrew people behind him, stretching his staff over the sea as the great walls of water crash back together into big foaming waves, the sea closing completely, morning sunrise light, no people or soldiers visible in the water, powerful but not frightening, child-friendly, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**mar-rojo-09 · Miriam canta y danza con panderos (Éxodo 15:1, 20-21)**
+```
+On the sunny shore of the Red Sea, Miriam, Moses's older sister, now an older woman with brown skin and long gray braided hair, wearing a light green dress and a cream shawl, joyfully dancing and playing a tambourine, leading a group of Hebrew women and girls who dance and play tambourines with her, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and the people singing and raising their hands in praise to God behind them, calm blue sea, golden morning light, celebration and gratitude, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```
