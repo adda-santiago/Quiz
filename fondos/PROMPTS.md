@@ -66,7 +66,7 @@ Para agregar una historia o categoría nueva, se suma al catálogo (`historias` 
 | `moises-bebe` | Moisés en el río | Éxodo 2 | 11 |
 | `zarza` | La zarza ardiente | Éxodo 3–4 | 10 |
 | `plagas` | Las plagas de Egipto | Éxodo 7–12 | 14 |
-| `mar-rojo` | El cruce del mar Rojo | Éxodo 14 | 1 |
+| `mar-rojo` | El cruce del mar Rojo | Éxodo 14 | 10 |
 | `mana` | El maná en el desierto | Éxodo 16 | — |
 | `diez-mandamientos` | Los Diez Mandamientos | Éxodo 19–20 | 1 |
 | `jerico` | Josué y los muros de Jericó | Josué 6 | — |

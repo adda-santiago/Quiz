@@ -815,6 +815,8 @@ A great joyful crowd of Hebrew families, men, women, children and elders with do
 
 ## 12. El cruce del mar Rojo (Éxodo 13–15) · `mar-rojo`
 
+✅ **Hecha**: las 9 láminas están en la galería (`mar-rojo-01.jpg` … `mar-rojo-09.jpg`).
+
 **Personajes**
 - Dios: la columna de nube (blanca con luz dorada) de día y la columna de fuego dorado de noche; nunca una figura.
 - Moisés, Aarón y el faraón: los mismos de «Las plagas de Egipto».

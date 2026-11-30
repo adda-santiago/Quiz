@@ -1667,6 +1667,87 @@
    "historias": [
     "plagas"
    ]
+  },
+  {
+   "archivo": "mar-rojo-01.jpg",
+   "mini": "mini/mar-rojo-01.jpg",
+   "nombre": "La columna de nube guía de día",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-02.jpg",
+   "mini": "mini/mar-rojo-02.jpg",
+   "nombre": "La columna de fuego alumbra de noche",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-03.jpg",
+   "mini": "mini/mar-rojo-03.jpg",
+   "nombre": "El faraón sale a perseguirlos",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-04.jpg",
+   "mini": "mini/mar-rojo-04.jpg",
+   "nombre": "El pueblo tiene miedo junto al mar",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-05.jpg",
+   "mini": "mini/mar-rojo-05.jpg",
+   "nombre": "La nube se pone entre ellos",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-06.jpg",
+   "mini": "mini/mar-rojo-06.jpg",
+   "nombre": "Moisés extiende la vara y el mar se abre",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-07.jpg",
+   "mini": "mini/mar-rojo-07.jpg",
+   "nombre": "El pueblo cruza por tierra seca",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-08.jpg",
+   "mini": "mini/mar-rojo-08.jpg",
+   "nombre": "Las aguas vuelven a su lugar",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
+  },
+  {
+   "archivo": "mar-rojo-09.jpg",
+   "mini": "mini/mar-rojo-09.jpg",
+   "nombre": "Miriam canta y danza con panderos",
+   "tipo": "historia",
+   "historias": [
+    "mar-rojo"
+   ]
   }
  ]
 }
