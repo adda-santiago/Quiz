@@ -63,7 +63,7 @@ Para agregar una historia o categoría nueva, se suma al catálogo (`historias` 
 | `abraham` | Abraham y la promesa | Génesis 12–22 | 12 |
 | `isaac-jacob` | Isaac, Jacob y Esaú | Génesis 25–33 | 12 |
 | `jose` | José y sus hermanos | Génesis 37–50 | 12 |
-| `moises-bebe` | Moisés en el río | Éxodo 2 | — |
+| `moises-bebe` | Moisés en el río | Éxodo 2 | 11 |
 | `zarza` | La zarza ardiente | Éxodo 3–4 | — |
 | `plagas` | Las plagas de Egipto | Éxodo 7–12 | — |
 | `mar-rojo` | El cruce del mar Rojo | Éxodo 14 | 1 |

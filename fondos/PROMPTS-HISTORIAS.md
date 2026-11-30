@@ -596,6 +596,8 @@ In the green land of Goshen in Egypt, Jacob, an old man with brown skin, a grey 
 
 ## 9. Moisés en el río (Éxodo 1–2) · `moises-bebe`
 
+✅ **Hecha**: las 11 láminas están en la galería (`moises-bebe-01.jpg` … `moises-bebe-11.jpg`).
+
 **Personajes**
 - Dios: solo luz dorada radiante.
 - Jocabed: madre hebrea, piel morena, pañuelo ocre y vestido café.
@@ -657,4 +659,67 @@ Moses as a young man raised in the palace, with brown skin, short dark hair and 
 **moises-bebe-11 · Moisés ayuda en el pozo de Madián (Éxodo 2:16-21)**
 ```
 Moses, a young man with brown skin, short dark hair and a short dark beard, now wearing a simple brown shepherd's robe and holding a wooden staff, kindly helping seven young shepherdesses draw water from a stone well for their thirsty sheep in the land of Midian, rocky hills and a few tents around, the girls smiling with gratitude, a new home and a new beginning, warm light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 10. La zarza ardiente (Éxodo 3–4) · `zarza`
+
+**Personajes**
+- Dios: solo la luz dorada de la zarza que arde sin consumirse (nunca una figura).
+- Moisés: ya mayor (unos 80 años), piel morena, barba larga oscura con canas, pañuelo ocre en la cabeza, túnica café de pastor y vara de madera.
+- Aarón: hermano mayor, barba larga gris, túnica azul oscuro con manto crema.
+- Jetro: sacerdote de Madián, anciano de barba blanca, túnica granate.
+- Séfora: esposa de Moisés, cabello oscuro bajo pañuelo rojo oscuro; dos hijos pequeños.
+- Pedagogía: la serpiente es amigable (sorpresa, no miedo). La mano con lepra (Éxodo 4:6-7) no se ilustra.
+
+**zarza-01 · Moisés cuida las ovejas en el desierto (Éxodo 3:1)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, leading a flock of sheep across a wide rocky desert toward a tall mountain, Mount Horeb rising in the distance, scattered desert shrubs, clear sky and soft morning light, peaceful and quiet, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-02 · Moisés ve la zarza ardiente (Éxodo 3:2-3)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, stopping with curiosity and wonder on a rocky mountainside, looking at a desert bush that burns with bright golden flames but is not consumed, its green leaves still fresh inside the fire, radiating warm golden light that represents the presence of God, the sheep grazing behind him, the golden glow lighting his face, mysterious and amazing moment, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-03 · Moisés se quita las sandalias (Éxodo 3:4-5)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, bending down to take off his sandals with reverence in front of a desert bush that burns with bright golden flames but is not consumed, its green leaves still fresh inside the fire, radiating warm golden light that represents the presence of God, the ground around softly glowing as holy ground, a humble and respectful moment, majestic and calm, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-04 · Dios habla a Moisés desde la zarza (Éxodo 3:6-10)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, kneeling and covering his face with his hand in awe before a desert bush that burns with bright golden flames but is not consumed, its green leaves still fresh inside the fire, radiating warm golden light that represents the presence of God, rays of golden light streaming out from the bush over the mountain, God calling Moses, holy and powerful but gentle, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-05 · Moisés pregunta: ¿quién soy yo? (Éxodo 3:11-14)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, standing before a desert bush that burns with bright golden flames but is not consumed, its green leaves still fresh inside the fire, radiating warm golden light that represents the presence of God with his hand on his chest and a humble, unsure expression, as if asking who am I, the warm light surrounding him with comfort and encouragement, a moment of doubt turning into trust, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-06 · La vara se convierte en serpiente (Éxodo 4:2-3)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, stepping back in surprise as his wooden staff lying on the ground turns into a harmless-looking brown snake, a desert bush that burns with bright golden flames but is not consumed, its green leaves still fresh inside the fire, radiating warm golden light that represents the presence of God glowing nearby, the sheep watching from a distance, surprising but not scary, child-friendly, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-07 · La serpiente vuelve a ser vara (Éxodo 4:4-5)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, bravely reaching down and holding the tail of the brown snake as it turns back into his wooden staff in his hand, sparkles of golden light around the staff, a desert bush that burns with bright golden flames but is not consumed, its green leaves still fresh inside the fire, radiating warm golden light that represents the presence of God in the background, a moment of growing courage and trust in God, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-08 · Aarón sale al encuentro de Moisés (Éxodo 4:14, 27)**
+```
+In the desert near the mountain, Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, joyfully hugging Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, after many years apart, both smiling with happy tears, a donkey and a few sheep nearby, warm sunset light, brotherly love and teamwork, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-09 · Moisés se despide y parte a Egipto (Éxodo 4:18-20)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, saying goodbye to Jethro, an elderly priest of Midian with a white beard and a maroon robe, in front of a few tents in Midian, Zipporah, Moses's wife, with brown skin and dark hair under a deep red headscarf, sitting on a donkey with two small boys, ready for the journey to Egypt, packed bags, morning light and a long road ahead, hopeful departure, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**zarza-10 · Moisés y Aarón hablan al pueblo (Éxodo 4:29-31)**
+```
+Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, standing before a gathering of Hebrew elders and families in simple worn clothes in Egypt, Aaron speaking with open arms, the people bowing their heads in worship and gratitude, mud brick houses and palm trees around, soft golden light from above, joy and hope that God has seen them, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```
