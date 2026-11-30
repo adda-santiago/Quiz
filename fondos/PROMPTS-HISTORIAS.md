@@ -666,6 +666,8 @@ Moses, a young man with brown skin, short dark hair and a short dark beard, now 
 
 ## 10. La zarza ardiente (Éxodo 3–4) · `zarza`
 
+✅ **Hecha**: las 10 láminas están en la galería (`zarza-01.jpg` … `zarza-10.jpg`).
+
 **Personajes**
 - Dios: solo la luz dorada de la zarza que arde sin consumirse (nunca una figura).
 - Moisés: ya mayor (unos 80 años), piel morena, barba larga oscura con canas, pañuelo ocre en la cabeza, túnica café de pastor y vara de madera.
@@ -722,4 +724,65 @@ Moses, now an older shepherd with brown skin, a long dark beard streaked with gr
 **zarza-10 · Moisés y Aarón hablan al pueblo (Éxodo 4:29-31)**
 ```
 Moses, now an older shepherd with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, standing before a gathering of Hebrew elders and families in simple worn clothes in Egypt, Aaron speaking with open arms, the people bowing their heads in worship and gratitude, mud brick houses and palm trees around, soft golden light from above, joy and hope that God has seen them, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+
+---
+
+## 11. Las plagas de Egipto (Éxodo 5–12) · `plagas`
+
+**Personajes**
+- Dios: solo luz dorada (en estas láminas se ve en la luz que protege a los israelitas).
+- Moisés y Aarón: los mismos de «La zarza ardiente».
+- El faraón: rey orgulloso y serio, piel morena, tocado real a rayas azul y oro, collar ancho de oro y túnica de lino blanco.
+- Pedagogía: el agua roja va «como pintura», sin sangre; ranas, mosquitos y langostas con un toque simpático. La muerte del ganado, las úlceras y la muerte de los primogénitos no se ilustran: la última plaga se cuenta con la Pascua (la familia protegida) y la salida de Egipto.
+
+**plagas-01 · Moisés y Aarón ante el faraón (Éxodo 5:1-2)**
+```
+In the grand throne room of an Egyptian palace with tall painted columns, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, standing bravely before Pharaoh, a proud stern king of Egypt with brown skin, wearing a blue and gold striped royal headdress, a wide golden collar and a white linen robe, seated on a golden throne, Moses raising his staff and asking him to let God's people go, Egyptian officials and guards watching, Pharaoh frowning with a hard heart, courageous moment, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-02 · La vara de Aarón se traga las otras (Éxodo 7:10-12)**
+```
+In Pharaoh's throne room, Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, watching as his staff, turned into a large brown snake, swallows the smaller snakes of the Egyptian magicians on the stone floor, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, standing beside him calmly, Pharaoh, a proud stern king of Egypt with brown skin, wearing a blue and gold striped royal headdress, a wide golden collar and a white linen robe, and the magicians in dark robes looking shocked, God's power shown, surprising but not scary, child-friendly, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-03 · El agua del Nilo se vuelve roja (Éxodo 7:20-21)**
+```
+At the bank of the Nile river, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, standing with the staff stretched out over the water, the whole river turning deep red like red paint, Egyptian people with clay jars looking surprised and worried because they cannot drink, palm trees and Egyptian buildings around, no blood, no gore, dramatic but gentle, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-04 · La plaga de las ranas (Éxodo 8:5-6)**
+```
+Inside a rich Egyptian palace, many cute green frogs jumping everywhere, on the floor, on the furniture, in the bowls and on Pharaoh's golden throne, Pharaoh, a proud stern king of Egypt with brown skin, wearing a blue and gold striped royal headdress, a wide golden collar and a white linen robe, standing on a chair with a surprised face, servants trying to catch the frogs, a slightly funny and lively scene for children, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-05 · Mosquitos y moscas por todas partes (Éxodo 8:16-24)**
+```
+An Egyptian street with mud brick houses and market stalls, small clouds of buzzing gnats and flies around the Egyptian people who are waving their arms and covering their heads, a little funny and annoying but not disgusting, child-friendly, soft light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-06 · El granizo y el fuego del cielo (Éxodo 9:22-26)**
+```
+Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, on a hill raising his staff toward a dark stormy sky over the fields of Egypt, big white hailstones falling and flashes of lightning, Egyptian crops bending in the storm, while in the far distance the land of Goshen where the Hebrews live stays calm under a patch of sunny blue sky, dramatic but not frightening, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-07 · La plaga de las langostas (Éxodo 10:12-15)**
+```
+A huge cloud of brown locusts flying over green Egyptian fields and palm trees, covering part of the sky, Egyptian farmers looking up in surprise holding their baskets, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, standing on a rise with his staff stretched out, the east wind blowing, dramatic but child-friendly, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-08 · Tres días de oscuridad (Éxodo 10:21-23)**
+```
+A wide view of an Egyptian city covered in deep thick darkness, Egyptian houses and pyramids barely visible in dark indigo shadows, while in the land of Goshen the small Hebrew homes glow with warm golden light from inside and Hebrew families are visible in the lighted windows, strong contrast between darkness and God's light, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-09 · La primera Pascua (Éxodo 12:7-11)**
+```
+Inside a humble Hebrew home at night, a Hebrew family with parents and children standing around a wooden table eating a simple meal of roasted lamb, flat bread and herbs, wearing sandals and cloaks, holding walking staffs, ready to leave in a hurry, the doorframe behind them marked with a red stripe on the top and sides, oil lamps glowing, warm golden light, God's protection, peaceful and reverent, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
+```
+
+**plagas-10 · El pueblo sale libre de Egipto (Éxodo 12:31-41)**
+```
+A great joyful crowd of Hebrew families, men, women, children and elders with donkeys, sheep, carts and bundles walking out of Egypt at dawn, Moses, an older man with brown skin, a long dark beard streaked with gray and an ochre headcloth, wearing a simple brown shepherd's robe and holding a wooden staff, and Aaron, Moses's older brother, with brown skin, a long gray beard and a deep blue robe with a cream mantle, leading the way with the staff raised, Egyptian city and pyramids behind them, children smiling and waving, golden sunrise light ahead, freedom and celebration, soft painterly digital illustration for a children's Bible lesson, clear and simple storytelling composition with one main focal point, one continuous scene that fills the entire frame edge to edge with the same level of detail everywhere, friendly and gentle style, warm and hopeful mood, gentle volumetric light, color palette of deep royal indigo, luminous cyan, soft magenta and warm golden light, 16:9 widescreen, no text, no letters, no numbers, no words, no logos, no watermarks
 ```

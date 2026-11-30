@@ -1451,6 +1451,96 @@
    "historias": [
     "moises-bebe"
    ]
+  },
+  {
+   "archivo": "zarza-01.jpg",
+   "mini": "mini/zarza-01.jpg",
+   "nombre": "Moisés cuida las ovejas en el desierto",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-02.jpg",
+   "mini": "mini/zarza-02.jpg",
+   "nombre": "Moisés ve la zarza ardiente",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-03.jpg",
+   "mini": "mini/zarza-03.jpg",
+   "nombre": "Moisés se quita las sandalias",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-04.jpg",
+   "mini": "mini/zarza-04.jpg",
+   "nombre": "Dios habla a Moisés desde la zarza",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-05.jpg",
+   "mini": "mini/zarza-05.jpg",
+   "nombre": "Moisés pregunta: ¿quién soy yo?",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-06.jpg",
+   "mini": "mini/zarza-06.jpg",
+   "nombre": "La vara se convierte en serpiente",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-07.jpg",
+   "mini": "mini/zarza-07.jpg",
+   "nombre": "La serpiente vuelve a ser vara",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-08.jpg",
+   "mini": "mini/zarza-08.jpg",
+   "nombre": "Aarón sale al encuentro de Moisés",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-09.jpg",
+   "mini": "mini/zarza-09.jpg",
+   "nombre": "Moisés se despide y parte a Egipto",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
+  },
+  {
+   "archivo": "zarza-10.jpg",
+   "mini": "mini/zarza-10.jpg",
+   "nombre": "Moisés y Aarón hablan al pueblo",
+   "tipo": "historia",
+   "historias": [
+    "zarza"
+   ]
   }
  ]
 }
