@@ -3410,7 +3410,12 @@ function vistaPresentar() {
 }
 /* Servidores para atravesar redes difíciles (wifi con aislamiento, datos móviles con CGNAT):
    STUN de Google + TURN público de respaldo (Open Relay, sin garantía) + TURN propio opcional de la configuración. */
+/* Servidor TURN de respaldo para toda la app (lo usan pantalla, jugadores, remoto y moderador).
+   Sin él, algunos teléfonos con datos móviles (redes de operador con NAT estricto) no logran conectarse.
+   Formato: { urls: ['turn:...:80', 'turns:...:443?transport=tcp'], username: '...', credential: '...' } */
+const TURN_APP = null;
 const ICE_BASE = [
+  ...(TURN_APP ? [TURN_APP] : []),
   { urls: ['stun:stun.l.google.com:19302', 'stun:stun1.l.google.com:19302'] },
   { urls: ['turn:openrelay.metered.ca:80', 'turn:openrelay.metered.ca:443', 'turn:openrelay.metered.ca:443?transport=tcp'], username: 'openrelayproject', credential: 'openrelayproject' },
 ];
@@ -4593,12 +4598,14 @@ function marcoJ(cuerpo, bg, preg) {
 function pantallaJ(icono, msg, bg, extra = '') { clearInterval(P.tInt); marcoJ(`<div class="estado-big">${icono}</div><h2>${msg}</h2>${extra}`, bg); }
 function conectarJugador() {
   if (!window.Peer) return pantallaJ('📵', tr('No se pudo cargar la conexión. Revisa tu internet.'), '#484550', `<button data-a="reintentar">${tr('Reintentar')}</button>`);
-  P.peer = new Peer(opcionesPeer());
-  P.peer.on('open', conectarConn);
+  if (P.peer) { try { P.peer.destroy(); } catch (_) { } }
+  diag('Jugador: conectando a la sala ' + P.code + ' (intento ' + ((P.intentos || 0) + 1) + ')');
+  const peer = P.peer = new Peer(opcionesPeer());
+  P.peer.on('open', id => { if (P.peer === peer) { diag('Servidor de señalización: conectado'); conectarConn(); } });
   pedirPantallaEncendida();
   P.peer.on('error', e => {
     if (e.type === 'peer-unavailable') pantallaJ('🔍', tr('No se encontró la sala {c}. Revisa el código.', { c: esc(P.code) }), '#484550', `<button data-a="reintentar">${tr('Reintentar')}</button>`);
-    else if (!P.conn || !P.conn.open) pantallaJ('📵', tr('Problema de conexión'), '#484550', ayudaRed());
+    else if (!P.conn || !P.conn.open) { diag('Error de PeerJS: ' + e.type); pantallaJ('📵', tr('Problema de conexión'), '#484550', ayudaRed() + detallesDiag()); }
   });
   P.peer.on('disconnected', () => { try { P.peer.reconnect(); } catch (e) { } });
 }
@@ -4609,8 +4616,15 @@ function conectarConn() {
   const c = P.peer.connect(PREFIJO + P.code, { reliable: true });
   P.conn = c; P.visto = Date.now();
   clearTimeout(P.tCon);
-  P.tCon = setTimeout(() => { if (P.conn === c && !c.open) { P.intentos = (P.intentos || 0) + 1; pantallaJ('📵', tr('No se pudo conectar'), '#484550', ayudaRed()); } }, 15000);
-  c.on('open', () => { clearTimeout(P.tCon); P.intentos = 0; P.visto = Date.now(); c.send({ t: 'join', pid: P.pid, name: P.name, avatar: P.avatar }); });
+  vigilarIce(c, () => { });
+  P.tCon = setTimeout(() => {
+    if (P.conn !== c || c.open) return;
+    P.intentos = (P.intentos || 0) + 1;
+    resumenIce(c).then(r => diag('Sin conexión tras 15 s · ' + r));
+    if (P.intentos < 2) { diag('Reintentando con una conexión nueva…'); return conectarJugador(); } // peer nuevo: el iPhone a veces deja «congelado» el enlace
+    pantallaJ('📵', tr('No se pudo conectar'), '#484550', ayudaRed() + detallesDiag());
+  }, 15000);
+  c.on('open', () => { clearTimeout(P.tCon); diag('Conectado con la pantalla'); P.intentos = 0; P.visto = Date.now(); c.send({ t: 'join', pid: P.pid, name: P.name, avatar: P.avatar }); });
   c.on('data', alRecibirJ);
   c.on('error', e => console.warn('conexión', e));
   c.on('close', () => reconectarJ(c));
